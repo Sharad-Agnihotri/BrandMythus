@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Creative Pitch · BrandMythus</title>
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/brand/favicon.svg?v=5" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/brand/app-icon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="agency-bar">
+    <div class="wide agency-bar-in">
+      <a class="nav-logo" href="index.html" aria-label="BrandMythus home">
+        <svg viewBox="-12 -88 678.3 108" role="img" aria-label="BrandMythus">
+          <use href="assets/brand/sprite.svg?v=5#mark" />
+          <use href="assets/brand/sprite.svg?v=5#word" />
+        </svg>
+      </a>
+      <div class="agency-bar-acts">
+        <a class="pitch-btn" href="index.html">← Home</a>
+        <button type="button" class="pitch-btn" id="btnRegenPitch" hidden>New angle</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="agency-main">
+    <div class="wide">
+      <div id="pitchLoadingView">
+        <p class="pitch-eyebrow" id="loadBrand">Agency Desk</p>
+        <h1 class="agency-h1">Crafting your creative pitch.</h1>
+        <div class="pitch-load-steps" id="loadSteps">
+          <div class="pitch-step is-active"><span class="pitch-dot"></span><span>Reading brand &amp; market
+              context</span></div>
+          <div class="pitch-step"><span class="pitch-dot"></span><span>Uncovering category cliché &amp; cultural
+              tension</span></div>
+          <div class="pitch-step"><span class="pitch-dot"></span><span>Developing 3 campaign territories</span></div>
+        </div>
+      </div>
+
+      <div id="pitchResultView" hidden>
+        <div class="pitch-top">
+          <div>
+            <p class="pitch-eyebrow" id="pitchMeta"></p>
+            <h1 class="agency-h1" id="pitchBrand"></h1>
+          </div>
+          <div class="pitch-top-acts">
+            <span class="pitch-voice-pill" id="pitchVoice"></span>
+            <a class="pitch-btn" href="index.html">Edit brief</a>
+          </div>
+        </div>
+
+        <div class="pitch-diag" id="pitchDiag"></div>
+
+        <div class="pitch-sec-head">
+          <h2>Select a Campaign Territory</h2>
+          <small>Choose the creative direction you want to take forward</small>
+        </div>
+
+        <div class="pitch-grid" id="pitchGrid"></div>
+
+        <div class="pitch-foot">
+          <span class="pitch-status" id="pitchStatus" role="status"></span>
+          <div class="pitch-foot-acts">
+            <button type="button" class="pitch-btn" id="btnCopyPitch">Copy Pitch</button>
+            <button type="button" class="pill pitch-lock" id="btnLockDir" disabled>Lock In Direction</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="pitchErrorView" hidden class="pitch-error-box">
+        <p class="pitch-eyebrow">Agency Desk</p>
+        <h1 class="agency-h1">Could not generate pitch.</h1>
+        <p class="pitch-err-msg" id="pitchErrMsg"></p>
+        <div class="pitch-foot-acts" style="margin-top: 20px;">
+          <a class="pitch-btn" href="index.html">Back to Home</a>
+          <button type="button" class="pill pitch-lock" id="btnRetryPitch">Try Again</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/agency.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BrandMythus Edit Room</title>
+<meta name="description" content="Edit your campaign like an agency: pick the look, change any word or picture, cut the reel, download.">
+<link rel="icon" href="assets/brand/favicon.svg?v=5" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/brand/app-icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=Space+Grotesk:wght@500;700&family=Syne:wght@700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/type.css">
+<link rel="stylesheet" href="css/edit.css">
+<link rel="stylesheet" href="css/mobile.css">
+<link rel="stylesheet" href="css/nav.css">
+<link rel="stylesheet" href="css/unify.css">
+<link rel="stylesheet" href="css/reel-direction.css">
+</head>
+<body data-site="bare">
+<a class="skip" href="#main">Skip to content</a>
+<header class="et">
+  <a class="et-logo serif" href="hq.html" id="etBack" aria-label="Back to Brand HQ"><svg class="bm" viewBox="-12 -88 678.3 108" role="img" aria-label="brandmythus"><use class="bm-m" href="assets/brand/sprite.svg?v=5#mark"/><use class="bm-w" href="assets/brand/sprite.svg?v=5#word"/></svg></a>
+  <div class="et-proj"><a id="brandBack" href="hq.html"><span aria-hidden="true">←</span> <b id="brandName">…</b></a><h1 id="ideaName"></h1></div>
+  <div class="et-undo" role="group" aria-label="Undo and redo"><button type="button" id="undoBtn" aria-label="Undo" title="Undo (Ctrl+Z)" disabled><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7L4 12l5 5M4 12h10a6 6 0 0 1 0 12h-2" transform="translate(0 -3)"/></svg></button><button type="button" id="redoBtn" aria-label="Redo" title="Redo (Ctrl+Shift+Z)" disabled><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 7l5 5-5 5M20 12H10a6 6 0 0 0 0 12h2" transform="translate(0 -3)"/></svg></button></div>
+  <nav class="et-tabs" role="tablist">
+    <button role="tab" data-tab="carousel" class="on">Carousel<span class="long"> &amp; posts</span></button>
+    <button role="tab" data-tab="reel">Reel</button>
+  </nav>
+  <span class="et-save mono" id="saveState">Loading</span>
+  <button class="b" id="crowdBtn" title="Show it to 100 simulated viewers before you post">Test with 100 people</button>
+  <div class="et-dl">
+    <button class="b" id="shBtn">Post<span class="long"> &amp; share</span></button>
+    <div class="menu" id="shMenu" hidden>
+      <button data-sh="schedule">Schedule or post now <em>IG · FB</em></button>
+      <button data-sh="approve">Send to client for approval</button>
+      <button data-sh="ads">Pictures and text for search ads <em>ZIP</em></button>
+    </div>
+  </div>
+  <div class="et-dl">
+    <button class="b b-main" id="dlBtn">Download <span aria-hidden="true">↓</span></button>
+    <div class="menu" id="dlMenu" hidden>
+      <button data-dl="slide">This slide <em>PNG</em></button>
+      <button data-dl="zip"><span id="dlZipName">Whole carousel</span> <em>ZIP</em></button>
+      <button data-dl="caption">Copy caption</button>
+      <button data-dl="reel">Reel video <em>MP4</em></button>
+    </div>
+  </div>
+</header>
+
+<main class="ed" id="main">
+  <!-- LEFT: the look -->
+  <aside class="ed-l">
+    <section class="pn" id="dirPn" hidden>
+      <h3>Direction <small>the world it lives in</small></h3>
+      <div class="dirs" id="dirs"></div>
+      <p class="hint dirwhy" id="dirWhy"></p>
+      <button type="button" class="b b-sm dirnew" id="dirNew">Three fresh directions</button>
+    </section>
+    <section class="pn fold" id="stylePn" hidden>
+      <h3><button type="button" aria-expanded="false">Classic styles</button></h3>
+      <div class="themes" id="themes"></div>
+    </section>
+    <section class="pn fold" hidden>
+      <h3><button type="button" aria-expanded="false">Lettering</button></h3>
+      <div class="chips fonts" id="fonts"></div>
+    </section>
+    <section class="pn fold">
+      <h3><button type="button" aria-expanded="false">Colours</button></h3>
+      <div class="pals" id="pals"></div>
+      <div class="swatches" id="swatches">
+        <label><input type="color" data-sw="0"><span>Main</span></label>
+        <label><input type="color" data-sw="1"><span>Dark</span></label>
+        <label><input type="color" data-sw="2"><span>Light</span></label>
+      </div>
+    </section>
+    <section class="pn fold" data-only="carousel">
+      <h3><button type="button" aria-expanded="false">Size</button></h3>
+      <div class="chips" id="aspects">
+        <button data-a="4:5">Post 4:5</button><button data-a="1:1">Square</button><button data-a="9:16">Story 9:16</button>
+      </div>
+    </section>
+    <section class="pn fold" data-only="reel">
+      <h3><button type="button" aria-expanded="false">Format</button></h3>
+      <div class="chips" id="raspects">
+        <button data-a="9:16">Reel 9:16</button><button data-a="4:5">Feed 4:5</button><button data-a="1:1">Square</button>
+      </div>
+    </section>
+  </aside>
+
+  <!-- CENTRE -->
+  <section class="ed-c">
+    <div class="view" id="vCarousel">
+      <div class="realbar" id="realBar" hidden>
+        <span>Posts look real when they show <b>your actual product</b>.</span>
+        <button class="b b-sm" id="addProduct">Add product photo</button>
+      </div>
+      <div class="setsw" id="setSw" hidden><button data-set="carousel" class="on">Carousel</button><button data-set="posts">Single posts</button></div>
+      <form class="ask" id="askForm">
+        <span class="ask-ic" aria-hidden="true">✦</span>
+        <input id="askInput" aria-label="Want a different story?" maxlength="300" placeholder="Want a different story? e.g. “make it about 5 AM marathon training”">
+
+        <button class="b b-sm" type="submit">Write new carousel</button>
+      </form>
+      <div class="stage" id="stage">
+        <button class="nav prev" id="prev" aria-label="Previous slide">‹</button>
+        <div class="frame" id="frame"><canvas id="slideCv"></canvas><div class="writing" id="writing" hidden><span></span>Writing your carousel…</div></div>
+        <button class="nav next" id="next" aria-label="Next slide">›</button>
+      </div>
+      <div class="strip" id="strip"></div>
+    </div>
+
+    <div class="view" id="vReel" hidden>
+      <div class="player">
+        <div class="pframe" id="pframe"><canvas id="reelCv"></canvas><button class="bigplay" id="bigPlay" aria-label="Play">▶</button></div>
+      </div>
+      <div class="pctl">
+        <button class="b b-sm" id="playBtn">▶ Play</button>
+        <span class="mono" id="tc">0:00.0 / 0:00.0</span>
+        <span class="mono audio-state" id="audioState"></span>
+      </div>
+      <div class="tl" id="tl">
+        <div class="tl-scroll" id="tlScroll">
+          <div class="tl-in" id="tlIn">
+            <div class="tl-ruler" id="ruler"></div>
+            <div class="tl-row tl-scenes" id="tlScenes"></div>
+            <div class="tl-row tl-voice" id="tlVoice"><span class="lane">Voice</span></div>
+            <div class="tl-row tl-music" id="tlMusic"><span class="lane">Music</span></div>
+            <div class="tl-head" id="playhead"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RIGHT: what's selected -->
+  <aside class="ed-r" id="inspector"></aside>
+</main>
+
+<!-- media drawer -->
+<!-- phones: one panel at a time under the pinned preview -->
+<nav class="mtabs" id="mtabs" aria-label="Editing panels">
+  <button data-mp="edit" class="on"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20h4L19 9l-4-4L4 16v4z"/></svg>Edit</button>
+  <button data-mp="look"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16 4 4 0 0 1 0-8 4 4 0 0 0 0-8z"/></svg>Look</button>
+</nav>
+<div class="dr-scrim" id="drScrim" hidden></div>
+<aside class="drawer" id="drawer" hidden aria-label="Pictures and clips">
+  <header><h3 id="drTitle">Choose a picture</h3><button class="x" id="drClose" aria-label="Close">✕</button></header>
+  <nav class="dr-tabs">
+    <button data-dt="lib" class="on">Your library</button>
+    <button data-dt="stock">Real photos</button>
+    <button data-dt="video">Video clips</button>
+    <button data-dt="ai">AI photo</button>
+    <button data-dt="shoot">Photoshoot</button>
+    <button data-dt="up">Upload</button>
+  </nav>
+  <div class="dr-body" id="drBody"></div>
+</aside>
+
+<div class="crowd-scrim" id="crowdScrim" hidden></div>
+<aside class="crowd" id="crowd" hidden aria-label="Viral test results" role="dialog">
+  <header><div><h3>Viral test</h3><p class="dim" id="crowdWhat">100 simulated viewers</p></div><button class="x" id="crowdClose" aria-label="Close">✕</button></header>
+  <div class="crowd-body" id="crowdBody"></div>
+</aside>
+<div class="lostcard" id="lost" hidden><div><h2>We can't find this campaign</h2><p>The link may be old, or the campaign was removed. Your other work is safe in Brand HQ.</p><div><a class="b b-main" href="hq.html">Open Brand HQ</a><button type="button" class="b" id="lostTry">Try again</button></div></div></div>
+<div class="guide3" id="guide3" hidden role="dialog" aria-label="How the Edit Room works"><ol><li><b>Change the colours</b> on the left if you like. Everything changes at once.</li><li><b>Click a slide, change any word</b> on the right.</li><li><b>Download</b> at the top, or schedule it.</li></ol><p>Made a mistake? Undo is next to the campaign's name.</p><button type="button" class="b b-main" id="guideOk">Got it</button></div>
+<div class="ov" id="renderOv" hidden>
+  <div class="ov-card">
+    <canvas id="ovCv"></canvas>
+    <h4 id="ovTitle">Rendering your reel</h4>
+    <div class="bar"><i id="ovBar"></i></div>
+    <p class="dim" id="ovNote">Keep this tab open - we record the edit in real time.</p>
+  </div>
+</div>
+<div class="md" id="md" hidden><div class="md-card" id="mdCard" role="dialog" aria-modal="true"></div></div>
+<div class="toast" id="toast" role="status"></div>
+<input type="file" id="fileIn" accept="image/*" hidden>
+
+<script src="vendor/jszip.min.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/render.js"></script>
+<script src="js/worlds.js"></script>
+<script src="js/reel-direction.js"></script>
+<script src="js/edit.js"></script>
+</body>
+</html>

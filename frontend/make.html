@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Making your ads — BrandMythus</title>
+<meta name="theme-color" content="#000000">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/brand/favicon.svg?v=5" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/landing.css">
+<link rel="stylesheet" href="css/make.css">
+<link rel="stylesheet" href="css/reel-direction.css">
+</head>
+<body class="mk">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="nav-logo" href="index.html" aria-label="BrandMythus home"><svg viewBox="-12 -88 678.3 108" role="img" aria-label="BrandMythus"><use href="assets/brand/sprite.svg?v=5#mark"/><use href="assets/brand/sprite.svg?v=5#word"/></svg></a>
+  <span></span>
+  <a class="pill small nav-cta glass-btn" href="index.html">Home</a>
+</header>
+
+<main id="main" class="mk-main">
+  <!-- 1 · what's happening: social trends and the brand's own world -->
+  <section class="mk-step" id="look" aria-labelledby="lookH">
+    <p class="eyebrow-s" id="lookFor"></p>
+    <h1 id="lookH">What's happening right now.</h1>
+    <p class="mk-sub">Before we make anything, we check what people are sharing on social media and what's going on in your world.</p>
+
+    <ol class="checks glass" id="checks" aria-live="polite">
+      <li data-c="brand"><i></i><span>Reading your brand</span></li>
+      <li data-c="social"><i></i><span>Checking what's trending on social media</span></li>
+      <li data-c="domain"><i></i><span>Looking at what's happening in your industry</span></li>
+    </ol>
+
+    <div id="found" hidden>
+      <section class="box glass" aria-labelledby="trH">
+        <div class="box-h"><h2 id="trH">Trending on social media</h2><span class="box-note" id="trNote"></span></div>
+        <p class="box-sub">Pick one to use in your posts, or leave it. Your ads work either way.</p>
+        <ul class="trends" id="trends"></ul>
+        <button type="button" class="more-btn" id="trMore" hidden></button>
+      </section>
+      <div class="two-box">
+        <section class="box glass" aria-labelledby="inH">
+          <div class="box-h"><h2 id="inH">In your industry</h2></div>
+          <div id="industry"></div>
+        </section>
+        <section class="box glass" aria-labelledby="upH">
+          <div class="box-h"><h2 id="upH">Coming up</h2></div>
+          <div id="coming"></div>
+        </section>
+      </div>
+      <reel-direction id="reelPlan"></reel-direction>
+      <div class="mk-go">
+        <button type="button" class="pill big" id="goBtn">Generate my posts</button>
+        <p class="mk-fine" id="goNote">We'll make your posts and a short video. It takes a few minutes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · making it -->
+  <section class="mk-step" id="making" hidden aria-labelledby="makeH">
+    <p class="eyebrow-s" id="makeFor"></p>
+    <h1 id="makeH">Making your ads.</h1>
+    <p class="mk-sub" id="makeSub">This takes a few minutes. You can leave this page open.</p>
+    <div class="prog glass">
+      <div class="bar"><i id="bar"></i></div>
+      <p class="now" id="now" aria-live="polite">Starting…</p>
+      <ol class="stages" id="stages">
+        <li data-s="idea"><i></i>The idea</li>
+        <li data-s="posts"><i></i>Your posts</li>
+        <li data-s="reel"><i></i>Your video</li>
+        <li data-s="pack"><i></i>Getting it ready</li>
+      </ol>
+      <p class="line" id="line" hidden></p>
+    </div>
+    <button type="button" class="text-btn" id="stopBtn">Stop</button>
+  </section>
+
+  <!-- 3 · ready -->
+  <section class="mk-step mk-done" id="ready" hidden aria-labelledby="readyH">
+    <div class="done-mark" aria-hidden="true">✓</div>
+    <h1 id="readyH">Your ads are ready.</h1>
+    <p class="mk-sub">Open the Edit Room to see your posts and video, change anything you like, and download them.</p>
+    <a class="pill big" id="editBtn" href="#">Open the Edit Room</a>
+  </section>
+
+  <!-- something went wrong -->
+  <section class="mk-step mk-done" id="oops" hidden aria-labelledby="oopsH">
+    <h1 id="oopsH">We couldn't finish that.</h1>
+    <p class="mk-sub" id="oopsMsg"></p>
+    <div class="mk-row"><button type="button" class="pill big" id="retryBtn">Try again</button><a class="text-btn" href="index.html">Back to home</a></div>
+  </section>
+  <!-- confirmation dialog for stopping a run -->
+  <div class="mk-ask" id="mkAsk" hidden role="alertdialog" aria-modal="true" aria-labelledby="mkAskT">
+    <div class="mk-ask-card glass">
+      <h2 id="mkAskT">Stop making your ads?</h2>
+      <p>What's done so far will be lost. Your answers stay saved.</p>
+      <div class="mk-ask-acts">
+        <button type="button" class="text-btn" id="mkAskKeep">Keep going</button>
+        <button type="button" class="pill" id="mkAskStop">Stop</button>
+      </div>
+    </div>
+  </div>
+</main>
+<script src="js/reel-direction.js"></script>
+<script src="js/make.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+reel-direction {
+  display:block; margin:24px auto; width:100%; max-width:720px; padding:clamp(14px,3vw,24px);
+  text-align:left; border:1px solid color-mix(in srgb,currentColor 20%,transparent);
+  background:color-mix(in srgb,currentColor 4%,transparent); border-radius:18px;
+}
+reel-direction .rd-title { font-size:22px; font-weight:650; letter-spacing:-.03em; margin-bottom:16px; }
+reel-direction :is(.rd-main,.rd-options), .rd-editor { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr)); gap:14px; }
+reel-direction label, .rd-editor label { display:block; font-size:14px; font-weight:600; min-width:0; }
+reel-direction :is(select,textarea), .rd-editor select {
+  display:block; margin-top:7px; width:100%; border-radius:10px; padding:11px;
+  font:inherit; font-size:16px; font-weight:400; line-height:1.35; color:inherit;
+  background:color-mix(in srgb,currentColor 6%,transparent); border:1px solid color-mix(in srgb,currentColor 24%,transparent);
+}
+reel-direction option, .rd-editor option { background:#242424; color:#fafafa; }
+reel-direction p, reel-direction small { font-size:13px; line-height:1.45; opacity:.8; margin:10px 0 0; }
+reel-direction .rd-hint { margin:10px 0 16px; }
+reel-direction summary { cursor:pointer; font-weight:600; font-size:14px; padding:14px 0; }
+reel-direction details { margin-top:8px; border-block:1px solid color-mix(in srgb,currentColor 15%,transparent); }
+reel-direction details[open] { padding-bottom:14px; }
+.rd-editor { margin-bottom:14px; }

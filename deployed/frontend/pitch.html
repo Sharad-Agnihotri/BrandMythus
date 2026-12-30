@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Presentation · Nukkad</title>
+<meta name="theme-color" content="#0d0c0a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%230d0c0a%22/%3E%3Ctext x=%2216%22 y=%2223%22 text-anchor=%22middle%22 font-family=%22Georgia%22 font-style=%22italic%22 font-size=%2222%22 fill=%22%23d0643a%22%3En%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Devanagari:wght@500&family=Noto+Sans+Tamil:wght@500&family=Noto+Sans+Bengali:wght@500&family=Noto+Sans+Telugu:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/live.css">
+<link rel="stylesheet" href="css/pitch.css">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=Space+Grotesk:wght@500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/mobile.css">
+</head>
+<body class="has-cursor" data-smooth="off">
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"><span></span></div>
+<div class="wipe" id="wipe" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="logo" href="index.html" data-wipe><span>nukk<i>a</i>d</span><span class="mono">presentation</span></a>
+  <div class="top-right">
+    <span class="mono dim hide-sm" id="slideNo">01 / 09</span>
+    <button class="pill" onclick="window.print()" data-cursor="PDF">Save as PDF</button>
+  </div>
+</header>
+<nav class="dots" id="dots" aria-label="Slides"></nav>
+<main id="deck"><section class="slide"><div class="slide-in"><p class="mono dim">Loading the pitch…</p></div></section></main>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/SplitText.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/core.js"></script>
+<script src="js/phone.js"></script>
+<script src="js/render.js"></script>
+<script src="js/pitch.js"></script>
+</body>
+</html>

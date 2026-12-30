@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Team &amp; Clients · BrandMythus</title>
+<meta name="description" content="Your team logins, brand kits and client approvals.">
+<meta name="theme-color" content="#0d0c0a">
+<link rel="icon" href="assets/brand/favicon.svg?v=5" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/brand/app-icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/nav.css">
+<link rel="stylesheet" href="css/unify.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="nav solid app" id="nav">
+  <a class="logo" href="index.html"><svg class="bm" viewBox="-12 -88 678.3 108" role="img" aria-label="brandmythus"><use class="bm-m" href="assets/brand/sprite.svg?v=5#mark"/><use class="bm-w" href="assets/brand/sprite.svg?v=5#word"/></svg></a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="hq.html">Brand HQ</a>
+    <a href="studio.html">Create</a>
+    <a href="calendar.html">Calendar</a>
+    <a href="trends.html">Trends</a>
+    <a href="team.html">Team</a>
+  </nav>
+  <div class="who" id="who"></div>
+</header>
+
+<main id="main" class="ap-main">
+  <section class="ap-head">
+    <div>
+      <span class="eyebrow"><i></i>Team &amp; clients</span>
+      <h1>Your team. <em>Your clients.</em></h1>
+      <p>Who can log in, and what your clients said about the work.</p>
+    </div>
+  </section>
+
+  <div class="ap-grid">
+    <section class="ap-card">
+      <h2>Client <em>approvals</em></h2>
+      <p class="sub">Send a review link from the Edit Room (<b>Post &amp; share → Send to client</b>). Their answers land here. Change requests can go straight back to the creative director.</p>
+      <div class="aps" id="aps"><p class="empty">Loading…</p></div>
+    </section>
+  </div>
+
+  <div class="ap-grid two">
+    <section class="ap-card" id="teamCard">
+      <h2>People <em>who log in</em></h2>
+      <p class="sub" id="teamSub">Owners manage everything. Editors make and post campaigns. Clients only see and approve their own brands' work.</p>
+      <div id="setup" hidden>
+        <p class="note">Right now BrandMythus is open to anyone who can reach it - fine on your own laptop. Before you put it online or invite anyone, make your owner account. After that every page needs a login.</p>
+        <p style="margin-top:14px"><a class="btn main" href="login.html">Make my owner account</a></p>
+      </div>
+      <div class="people" id="people"></div>
+      <form class="form" id="addUser" hidden style="margin-top:18px">
+        <div class="row"><input class="in" id="uName" placeholder="Name" aria-label="Name" maxlength="80"><input class="in" id="uEmail" type="email" placeholder="Email" aria-label="Email" required maxlength="120"></div>
+        <div class="row"><select id="uRole" aria-label="What they can do"><option value="editor">Editor - makes and posts</option><option value="client">Client - reviews their brands</option><option value="owner">Owner - everything</option></select>
+          <input class="in" id="uPw" type="password" placeholder="Starting password (8+ characters)" aria-label="Starting password" minlength="8" required autocomplete="new-password"></div>
+        <input class="in" id="uBrands" aria-label="Client's brands" placeholder="Client's brands, comma separated (e.g. Tapri Co., Rasoi Masale)" hidden>
+        <button class="btn main">Add person</button>
+      </form>
+    </section>
+
+    <section class="ap-card">
+      <h2>Your <em>brands</em></h2>
+      <p class="sub">Brands live in Brand HQ. Anything you brief in Create is saved there by itself, and fills in next time.</p>
+      <div class="kits" id="kits"><p class="empty">Loading…</p></div>
+    </section>
+  </div>
+</main>
+
+<script src="js/app.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/team.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Content Calendar · BrandMythus</title>
+<meta name="description" content="Everything scheduled to post, what already went out, and the results it earned.">
+<meta name="theme-color" content="#0d0c0a">
+<link rel="icon" href="assets/brand/favicon.svg?v=5" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/brand/app-icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/nav.css">
+<link rel="stylesheet" href="css/unify.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="nav solid app" id="nav">
+  <a class="logo" href="index.html"><svg class="bm" viewBox="-12 -88 678.3 108" role="img" aria-label="brandmythus"><use class="bm-m" href="assets/brand/sprite.svg?v=5#mark"/><use class="bm-w" href="assets/brand/sprite.svg?v=5#word"/></svg></a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="hq.html">Brand HQ</a>
+    <a href="studio.html">Create</a>
+    <a href="calendar.html">Calendar</a>
+    <a href="trends.html">Trends</a>
+    <a href="team.html">Team</a>
+  </nav>
+  <div class="who" id="who"></div>
+</header>
+
+<main id="main" class="ap-main">
+  <section class="ap-head">
+    <div>
+      <span class="eyebrow"><i></i>Content calendar</span>
+      <h1>Post it. <em>Then learn from it.</em></h1>
+      <p id="calFor">Everything you scheduled, what went out, and the numbers it earned.</p>
+    </div>
+  </section>
+
+  <div class="cal-bar">
+    <h2 id="month">…</h2>
+    <button class="btn sm ghost" id="prevM" aria-label="Previous month">‹</button>
+    <button class="btn sm ghost" id="todayM">Today</button>
+    <button class="btn sm ghost" id="nextM" aria-label="Next month">›</button>
+    <button class="btn sm" id="pull">Refresh results</button>
+  </div>
+  <div class="cal" id="cal"></div>
+
+  <div class="ap-grid two">
+    <section class="ap-card">
+      <h2>Coming <em>up</em></h2>
+      <p class="sub">Schedule new posts from the Edit Room: open a campaign, then <b>Post &amp; share → Schedule</b>.</p>
+      <div class="list" id="upcoming"><p class="empty">Loading…</p></div>
+    </section>
+    <section class="ap-card">
+      <h2>Posted &amp; <em>results</em></h2>
+      <p class="sub">Connected accounts bring their numbers back by themselves. Posted somewhere else? Type the numbers in - they count just the same.</p>
+      <div class="list" id="posted"><p class="empty">Loading…</p></div>
+    </section>
+  </div>
+  <section class="cal-conn">
+    <h2>Posting accounts</h2>
+    <p class="sub">Connect these once and scheduled posts go out by themselves. Until then, download and post by hand.</p>
+    <div class="conns" id="conns"></div>
+  </section>
+  <p class="note" id="log" style="margin-top:18px"></p>
+</main>
+
+<script src="js/app.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/calendar.js"></script>
+</body>
+</html>

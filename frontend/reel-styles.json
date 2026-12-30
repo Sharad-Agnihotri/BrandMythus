@@ -1,0 +1,9 @@
+{
+  "luxury": {"name":"Luxury film","hint":"Reveal a detail in soft side light. Hold the product in a slow push-in.","grade":"warm","pace":"story","music":"dramatic","camera":"push","type":"serif","cuts":["fade","cut","fade"]},
+  "energy": {"name":"High energy","hint":"Follow movement across fast cuts. Land the reveal on a downbeat.","grade":"filmic","pace":"punchy","music":"upbeat","camera":"snap","type":"bold","cuts":["cut","whip","cut","zoom"]},
+  "editorial": {"name":"Editorial","hint":"Alternate negative space and tactile close-ups with restrained type.","grade":"mono","pace":"cinematic","music":"warm","camera":"glide","type":"serif","cuts":["cut","wipe","cut"]},
+  "ugc": {"name":"Creator / UGC","hint":"Show a first-person demonstration with handheld movement and spoken captions.","grade":"clean","pace":"punchy","music":"playful","camera":"hand","type":"spoken","cuts":["cut"]},
+  "documentary": {"name":"Documentary","hint":"Open wide, observe the process, then linger on a human detail.","grade":"filmic","pace":"story","music":"warm","camera":"still","type":"quiet","cuts":["cut","cut","fade"]},
+  "product": {"name":"Product commercial","hint":"Move from material and texture to a clear, uninterrupted product reveal.","grade":"clean","pace":"cinematic","music":"upbeat","camera":"push","type":"brand","cuts":["cut","slide","fade"]},
+  "motion": {"name":"Motion graphics","hint":"Build the story from oversized words, graphic masks and rhythmic wipes.","grade":"clean","pace":"punchy","music":"playful","camera":"glide","type":"bold","cuts":["wipe","cut","slide"]}
+}

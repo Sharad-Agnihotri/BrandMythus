@@ -1,0 +1,220 @@
+{
+  "doc": {
+    "brand": {
+      "name": "MILE ZERO",
+      "handle": ""
+    },
+    "look": {
+      "theme": "bold",
+      "fonts": "loud",
+      "palette": [
+        "#c5dca6",
+        "#121615",
+        "#f8f8ed"
+      ]
+    },
+    "library": [
+      {
+        "id": "v20",
+        "url": "/media/stock-proof-mile-zero/shot0.mp4",
+        "video": true,
+        "credit": "Hands holding a smart watch with the sto / Mixkit"
+      },
+      {
+        "id": "v7",
+        "url": "/media/stock-proof-mile-zero/shot1.mp4",
+        "video": true,
+        "credit": "Woman running above the camera on a runn / Mixkit"
+      },
+      {
+        "id": "v19",
+        "url": "/media/stock-proof-mile-zero/shot2.mp4",
+        "video": true,
+        "credit": "Man jogging on a running track on a sunn / Mixkit"
+      },
+      {
+        "id": "v8",
+        "url": "/media/stock-proof-mile-zero/shot3.mp4",
+        "video": true,
+        "credit": "Man runs past ground level shot / Mixkit"
+      },
+      {
+        "id": "v18",
+        "url": "/media/stock-proof-mile-zero/shot4.mp4",
+        "video": true,
+        "credit": "Pair of man and woman athletes running o / Mixkit"
+      }
+    ],
+    "reel": {
+      "scenes": [
+        {
+          "visual": {
+            "asset": "v20",
+            "type": "video"
+          },
+          "role": "hook",
+          "text": "Start the clock.",
+          "vo": "",
+          "action": "stopwatch",
+          "camera": "wide",
+          "dur": 1.67,
+          "focus": {
+            "x": 0.5,
+            "y": 0.71
+          },
+          "transition": "cut",
+          "anim": "zoom"
+        },
+        {
+          "visual": {
+            "asset": "v7",
+            "type": "video"
+          },
+          "role": "conflict",
+          "text": "",
+          "vo": "",
+          "action": "running",
+          "camera": "wide",
+          "dur": 1.66,
+          "focus": {
+            "x": 0.5,
+            "y": 0.4
+          },
+          "transition": "cut",
+          "anim": "zoom"
+        },
+        {
+          "visual": {
+            "asset": "v19",
+            "type": "video"
+          },
+          "role": "escalation",
+          "text": "One more.",
+          "vo": "",
+          "action": "track",
+          "camera": "wide",
+          "dur": 1.11,
+          "focus": {
+            "x": 0.5,
+            "y": 0.4
+          },
+          "transition": "whip",
+          "anim": "zoom"
+        },
+        {
+          "visual": {
+            "asset": "v8",
+            "type": "video"
+          },
+          "role": "payoff",
+          "text": "",
+          "vo": "",
+          "action": "track",
+          "camera": "wide",
+          "dur": 1.67,
+          "focus": {
+            "x": 0.5,
+            "y": 0.4
+          },
+          "transition": "cut",
+          "anim": "zoom"
+        },
+        {
+          "visual": {
+            "asset": "v18",
+            "type": "video"
+          },
+          "role": "twist_hero",
+          "text": "Run with us.",
+          "vo": "",
+          "action": "sprint",
+          "camera": "wide",
+          "dur": 2.22,
+          "focus": {
+            "x": 0.5,
+            "y": 0.4
+          },
+          "transition": "cut",
+          "anim": "zoom"
+        }
+      ],
+      "aspect": "9:16",
+      "end": {
+        "line": "First light.\nFirst mile.",
+        "cta": "Saturday   /   5:30 AM"
+      },
+      "bars": false,
+      "style": "energy",
+      "grade": "mono",
+      "pace": "punchy",
+      "mood": "upbeat",
+      "cameraMove": "still",
+      "typography": "bold",
+      "target": 0,
+      "voice": "none",
+      "captions": false,
+      "letterbox": false,
+      "direction": "Monochrome track session. Open tight on a stopwatch, alternate low angles and close sprints, then show the runners together. Cut on the beat with a single whip. Finish on a pale green club poster.",
+      "focus": "auto"
+    }
+  },
+  "audio": {
+    "voice": null,
+    "natural": [
+      1.8,
+      1.8,
+      1.8,
+      1.8,
+      1.8
+    ],
+    "durs": [
+      1.67,
+      1.66,
+      1.11,
+      1.67,
+      2.22
+    ],
+    "starts": [
+      0,
+      1.67,
+      3.33,
+      4.44,
+      6.11
+    ],
+    "total": 10.93,
+    "bpm": 108,
+    "music": "/media/stock-proof-mile-zero/edit/music-53e2820e02d5.wav",
+    "voices": {
+      "ava": "Ava \u00b7 warm, natural & expressive",
+      "andrew": "Andrew \u00b7 calm, thoughtful storyteller",
+      "jenny": "Jenny \u00b7 gentle, friendly & clear",
+      "neerja": "Neerja \u00b7 Indian English, expressive",
+      "prabhat": "Prabhat \u00b7 Indian English, grounded",
+      "swara": "Swara \u00b7 Hindi, warm & expressive",
+      "madhur": "Madhur \u00b7 Hindi, deep & calm",
+      "ryan": "Ryan \u00b7 British, understated"
+    }
+  },
+  "sources": [
+    [
+      "Hands holding a smart watch with the stopwatch running",
+      "https://mixkit.co/free-stock-video/hands-holding-a-smart-watch-with-the-stopwatch-running-32808/"
+    ],
+    [
+      "Woman running above the camera on a running track",
+      "https://mixkit.co/free-stock-video/woman-running-above-the-camera-on-a-running-track-32807/"
+    ],
+    [
+      "Man jogging on a running track on a sunny day",
+      "https://mixkit.co/free-stock-video/man-jogging-on-a-running-track-on-a-sunny-day-32799/"
+    ],
+    [
+      "Man runs past ground level shot",
+      "https://mixkit.co/free-stock-video/man-runs-past-ground-level-shot-32809/"
+    ],
+    [
+      "Pair of man and woman athletes running on a track",
+      "https://mixkit.co/free-stock-video/pair-of-man-and-woman-athletes-running-on-a-track-32813/"
+    ]
+  ]
+}

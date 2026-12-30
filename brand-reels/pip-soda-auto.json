@@ -1,0 +1,404 @@
+{
+  "doc": {
+    "v": 1,
+    "run_id": "automatic-pip-soda",
+    "brand": {
+      "name": "Pip Soda",
+      "handle": "@pipsoda",
+      "colors": [
+        "#ffb7c6",
+        "#561427",
+        "#ffefde"
+      ],
+      "logo": null,
+      "logo_colors": [],
+      "product": null,
+      "cutout": null
+    },
+    "language": "English",
+    "look": {
+      "theme": "tweet",
+      "world": 0,
+      "fonts": "auto",
+      "palette": [
+        "#ffb7c6",
+        "#561427",
+        "#ffefde"
+      ],
+      "aspect": "4:5"
+    },
+    "posts": [
+      {
+        "id": "p0-8220",
+        "kind": "point",
+        "type": "",
+        "kicker": "",
+        "title": "Simply Pip Soda.",
+        "body": "Pip Soda. Handmade.",
+        "img": null,
+        "theme": "bold",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true,
+        "single": true,
+        "cta": "Pip Soda   /   Sour cherry",
+        "caption": "#ad Pip Soda. Handmade.",
+        "options": []
+      },
+      {
+        "id": "p1-8220",
+        "kind": "point",
+        "type": "",
+        "kicker": "",
+        "title": "Handmade",
+        "body": "Made for people who would love this product.",
+        "img": null,
+        "theme": "editorial",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true,
+        "single": true,
+        "cta": "Shop now",
+        "caption": "#ad Pip Soda. Handmade.",
+        "options": []
+      },
+      {
+        "id": "p2-8220",
+        "kind": "point",
+        "type": "",
+        "kicker": "",
+        "title": "Is there an easier way?",
+        "body": "Yes. Pip Soda.",
+        "img": null,
+        "theme": "tweet",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true,
+        "single": true,
+        "cta": "",
+        "caption": "#ad Pip Soda. Handmade.",
+        "options": []
+      },
+      {
+        "id": "p3-8220",
+        "kind": "point",
+        "type": "",
+        "kicker": "",
+        "title": "Meet Pip Soda.",
+        "body": "Handmade",
+        "img": null,
+        "theme": "noir",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true,
+        "single": true,
+        "cta": "Swipe up",
+        "caption": "#ad Pip Soda. Handmade.",
+        "options": []
+      }
+    ],
+    "carousel": [
+      {
+        "id": "s0-8220",
+        "kind": "cover",
+        "kicker": "The obvious choice",
+        "title": "Simply Pip Soda.",
+        "body": "",
+        "img": null,
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true,
+        "wants": "photo"
+      },
+      {
+        "id": "s1-8220",
+        "kind": "point",
+        "kicker": "",
+        "title": "Drop.",
+        "body": "",
+        "img": null,
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true
+      },
+      {
+        "id": "s2-8220",
+        "kind": "product",
+        "kicker": "Pip Soda",
+        "title": "Handmade",
+        "body": "Made for people who would love this product.",
+        "img": null,
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true,
+        "wants": "photo"
+      },
+      {
+        "id": "s3-8220",
+        "kind": "cta",
+        "kicker": "Pip Soda",
+        "title": "Cherry on top!",
+        "body": "Pip Soda   /   Sour cherry",
+        "img": null,
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true
+      }
+    ],
+    "caption": "#ad Pip Soda. Handmade.",
+    "hashtags": [
+      "#PipSoda"
+    ],
+    "reel": {
+      "aspect": "9:16",
+      "voice": "none",
+      "mood": "upbeat",
+      "grade": "clean",
+      "pace": "cinematic",
+      "captions": false,
+      "bars": false,
+      "storyline": "How Pip Soda turns daily frustration into quiet confidence for people who would love this product.",
+      "scenes": [
+        {
+          "id": "sc0",
+          "text": "Pop.",
+          "vo": "Pop.",
+          "role": "hook",
+          "emotion": "curious",
+          "action": "Person waking up in warm soft light before using Sour cherry soda",
+          "broll": "Sour cherry soda",
+          "camera": "wide",
+          "dur": null,
+          "visual": {
+            "type": "video",
+            "asset": "clip-e0d7df698daac7",
+            "offset": 0.0,
+            "available": 5.25
+          },
+          "anim": "slide",
+          "transition": "cut",
+          "stock_auto": true,
+          "focus": {
+            "x": 0.5,
+            "y": 0.4
+          },
+          "stock_query": "opening soda can"
+        },
+        {
+          "id": "sc1",
+          "text": "Drop.",
+          "vo": "Drop.",
+          "role": "conflict",
+          "emotion": "tense",
+          "action": "Thoughtful close look at everyday friction without Sour cherry soda",
+          "broll": "Sour cherry soda",
+          "camera": "close_up",
+          "dur": null,
+          "visual": {
+            "type": "video",
+            "asset": "clip-c95286e5e6bd7a",
+            "offset": 0.75,
+            "available": 11.25
+          },
+          "anim": "slide",
+          "transition": "cut",
+          "stock_auto": true,
+          "focus": {
+            "x": 0.5,
+            "y": 0.4
+          },
+          "stock_query": "ice cubes"
+        },
+        {
+          "id": "sc2",
+          "text": "Fizz.",
+          "vo": "Fizz.",
+          "role": "twist_hero",
+          "emotion": "hopeful",
+          "action": "Clean natural focus on Sour cherry soda in use",
+          "broll": "Sour cherry soda",
+          "camera": "macro",
+          "dur": null,
+          "visual": {
+            "type": "video",
+            "asset": "clip-110996a3a8a0dc",
+            "offset": 5.5,
+            "available": 14.5
+          },
+          "anim": "slide",
+          "transition": "slide",
+          "stock_auto": true,
+          "focus": {
+            "x": 0.24,
+            "y": 0.4
+          },
+          "stock_query": "bubbles soda"
+        },
+        {
+          "id": "sc3",
+          "text": "",
+          "vo": "",
+          "role": "payoff",
+          "emotion": "relieved",
+          "action": "Relaxed satisfaction in warm golden light with Sour cherry soda",
+          "broll": "Sour cherry soda",
+          "camera": "wide",
+          "dur": null,
+          "visual": {
+            "type": "video",
+            "asset": "clip-610f5dd3cc4e82",
+            "offset": 11.0,
+            "available": 8.0
+          },
+          "anim": "slide",
+          "transition": "fade",
+          "stock_auto": true,
+          "focus": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "stock_query": "pouring soda"
+        },
+        {
+          "id": "sc4",
+          "text": "Sour cherry.",
+          "vo": "Sour cherry.",
+          "role": "tagline",
+          "emotion": "warm",
+          "action": "Calm closing hero focus on Sour cherry soda",
+          "broll": "Sour cherry soda",
+          "camera": "close_up",
+          "dur": null,
+          "visual": {
+            "type": "color"
+          },
+          "wants": "photo",
+          "anim": "slide",
+          "transition": "cut"
+        }
+      ],
+      "end": {
+        "line": "Cherry on top!",
+        "cta": "Pip Soda   /   Sour cherry"
+      },
+      "style": "product",
+      "cameraMove": "push",
+      "typography": "brand",
+      "target": 15,
+      "letterbox": false,
+      "direction": "Playful sour cherry soda spot. Let the red can snap open, drop ice into water, match cut to red bubbles, then pour over ice. Use rounded bold lettering, pink and burgundy, with playful percussion.",
+      "focus": "auto"
+    },
+    "library": [
+      {
+        "id": "clip-610f5dd3cc4e82",
+        "kind": "video",
+        "url": "/library/clip-610f5dd3cc4e82.mp4",
+        "video": true,
+        "credit": "Pouring coke on a glass with ice generat / Mixkit",
+        "source_url": "https://mixkit.co/free-stock-video/pouring-coke-on-a-glass-with-ice-generates-soda-bubbles-50522/",
+        "title": "Pouring coke on a glass with ice generates soda bubbles"
+      },
+      {
+        "id": "clip-e0d7df698daac7",
+        "kind": "video",
+        "url": "/library/clip-e0d7df698daac7.mp4",
+        "video": true,
+        "credit": "A hand opens a red can of coke over a / Mixkit",
+        "source_url": "https://mixkit.co/free-stock-video/a-hand-opens-a-red-can-of-coke-over-a-50520/",
+        "title": "A hand opens a red can of coke over a"
+      },
+      {
+        "id": "clip-c95286e5e6bd7a",
+        "kind": "video",
+        "url": "/library/clip-c95286e5e6bd7a.mp4",
+        "video": true,
+        "credit": "Two ice cubes falling into water in blac / Mixkit",
+        "source_url": "https://mixkit.co/free-stock-video/two-ice-cubes-falling-into-water-in-black-and-white-44756/",
+        "title": "Two ice cubes falling into water in black and white"
+      },
+      {
+        "id": "clip-110996a3a8a0dc",
+        "kind": "video",
+        "url": "/library/clip-110996a3a8a0dc.mp4",
+        "video": true,
+        "credit": "Texture of bubbles from a soda / Mixkit",
+        "source_url": "https://mixkit.co/free-stock-video/texture-of-bubbles-from-a-soda-5080/",
+        "title": "Texture of bubbles from a soda"
+      }
+    ],
+    "queries": [
+      "Sour cherry soda",
+      "Sour cherry soda",
+      "Sour cherry soda",
+      "Sour cherry soda",
+      "Sour cherry soda"
+    ],
+    "needs_copy": true,
+    "scene_prompts": [
+      "premium product photo of Sour cherry soda in a real, warm setting, natural light"
+    ],
+    "updated": 1797609508.220346
+  },
+  "audio": {
+    "voice": null,
+    "natural": [
+      1.8,
+      1.8,
+      1.8,
+      1.8,
+      1.8
+    ],
+    "durs": [
+      2.222,
+      1.667,
+      3.333,
+      2.222,
+      2.355
+    ],
+    "starts": [
+      0,
+      2.222,
+      3.889,
+      7.222,
+      9.444
+    ],
+    "total": 15.0,
+    "bpm": 108,
+    "music": "/media/automatic-pip-soda/edit/music-5c7a69fde8f9.wav",
+    "voices": {
+      "ava": "Ava \u00b7 warm, natural & expressive",
+      "andrew": "Andrew \u00b7 calm, thoughtful storyteller",
+      "jenny": "Jenny \u00b7 gentle, friendly & clear",
+      "neerja": "Neerja \u00b7 Indian English, expressive",
+      "prabhat": "Prabhat \u00b7 Indian English, grounded",
+      "swara": "Swara \u00b7 Hindi, warm & expressive",
+      "madhur": "Madhur \u00b7 Hindi, deep & calm",
+      "ryan": "Ryan \u00b7 British, understated"
+    }
+  }
+}

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brand HQ · BrandMythus</title>
+<meta name="theme-color" content="#0d0c0a">
+<link rel="icon" href="assets/brand/favicon.svg?v=5" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/brand/app-icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Devanagari:wght@500&family=Noto+Sans+Tamil:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/live.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/project.css">
+<link rel="stylesheet" href="css/type.css">
+<link rel="stylesheet" href="css/hq.css">
+<link rel="stylesheet" href="css/mobile.css">
+<link rel="stylesheet" href="css/nav.css">
+<link rel="stylesheet" href="css/unify.css">
+</head>
+<body data-smooth="off">
+<div class="grain" aria-hidden="true"></div>
+<div class="wipe" id="wipe" aria-hidden="true"></div>
+
+<div class="hq">
+  <aside class="side">
+    <a class="logo" href="index.html" data-wipe><svg class="bm" viewBox="-12 -88 678.3 108" role="img" aria-label="brandmythus"><use class="bm-m" href="assets/brand/sprite.svg?v=5#mark"/><use class="bm-w" href="assets/brand/sprite.svg?v=5#word"/></svg></a>
+    <div class="side-top"><h2>Your brands</h2><span id="brandCount"></span></div>
+    <label class="find" id="findRow" hidden><input id="find" type="search" placeholder="Find a brand" aria-label="Find a brand"></label>
+    <nav id="brandList" class="brand-list" aria-label="Your brands"></nav>
+    <button class="new-brand" id="newBrandBtn">+ Add a brand</button>
+    <nav class="side-foot" aria-label="Main">
+      <a data-app="studio.html" href="studio.html">Create</a><a href="calendar.html">Calendar</a><a href="trends.html">Trends</a><a href="team.html">Team</a>
+    </nav>
+  </aside>
+
+  <main class="main" id="main">
+    <section class="empty-hq" id="emptyHq" hidden>
+      <h1>Every brand, <em>one place.</em></h1>
+      <p>Brief a brand in Create and it shows up here by itself, with its campaigns. From here you can make more, approve them and see what works.</p>
+      <div class="empty-acts"><a class="cta big" href="studio.html" data-wipe>Brief a brand</a><button class="cta ghost big" id="emptyNew">Add one here</button></div>
+    </section>
+
+    <section class="bview" id="bview" hidden>
+      <header class="bhead">
+        <span class="bav" id="bAv"></span>
+        <div class="bhead-l"><h1 id="bName"></h1><p id="bWhat"></p></div>
+        <div class="bhead-r"><button class="btn" id="editBtn">Edit details</button><button class="btn ghost" id="removeBtn">Remove</button></div>
+      </header>
+
+      <div class="purpose">
+        <p><b>Brand HQ is this brand's manager.</b> It learns the brand, plans the month, makes each post a few days early and learns from the results. Nothing is posted without your OK.</p>
+      </div>
+
+      <ol class="path" id="path" aria-label="Where this brand is"></ol>
+
+      <div class="tabs" id="tabs" role="tablist">
+        <button role="tab" data-tab="home">Monthly plan<i id="tAuto"></i></button>
+        <button role="tab" data-tab="campaigns">Campaigns<i id="tWait"></i></button>
+        <button role="tab" data-tab="brand">Brand profile</button>
+        <button role="tab" data-tab="history">History<i id="tHist"></i></button>
+      </div>
+
+      <section class="run" id="run" hidden>
+        <div class="run-h"><h2 id="runTitle">Working on it</h2><span class="mono dim" id="runTime"></span><button class="btn sm ghost" id="runClose" hidden>Close</button></div>
+        <p class="run-sub" id="runSub"></p>
+        <ol class="steps" id="steps"></ol>
+        <div id="runBody"></div>
+      </section>
+
+      <div id="pane" role="tabpanel"></div>
+    </section>
+  </main>
+</div>
+
+<!-- add or edit a brand -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalT">
+  <form class="modal-card form-card" id="brandForm" autocomplete="off">
+    <div class="modal-h"><h2 id="modalT">Add a brand</h2><button type="button" id="modalClose" aria-label="Close">✕</button></div>
+    <p class="modal-sub" id="modalSub"></p>
+    <div class="two">
+      <div class="q"><label for="fBrand">Brand name</label><input id="fBrand" required maxlength="60" placeholder="e.g. Zappy"></div>
+      <div class="q"><label for="fProduct">What do you sell?</label><input id="fProduct" required minlength="2" maxlength="200" placeholder="e.g. 10-minute grocery delivery"></div>
+    </div>
+    <div class="two">
+      <div class="q"><label for="fTruth">Why do people choose it?</label><input id="fTruth" required minlength="3" maxlength="200" placeholder="e.g. groceries in 10 minutes"></div>
+      <div class="q"><label for="fAudience">Who is it for?</label><input id="fAudience" maxlength="160" placeholder="e.g. busy young professionals"></div>
+    </div>
+    <details class="more" id="moreBox">
+      <summary>More details <span>optional, but they make the work sharper</span></summary>
+      <div class="more-in">
+        <div class="two">
+          <div class="q"><label for="fPrice">Price</label><input id="fPrice" maxlength="120" placeholder="e.g. free delivery above ₹199"></div>
+          <div class="q"><label for="fOffer">Current offer</label><input id="fOffer" maxlength="200" placeholder="e.g. ₹100 off first order"></div>
+        </div>
+        <div class="q"><label for="fProof">Real proof <span>(reviews, ratings, numbers: we only use what you write)</span></label><input id="fProof" maxlength="400" placeholder="e.g. 4.4★ from 10,000 ratings"></div>
+        <div class="two">
+          <div class="q"><label for="fRegion">Where are your buyers?</label><input id="fRegion" maxlength="120" placeholder="e.g. Bengaluru and Pune"></div>
+          <div class="q"><label for="fWebsite">Website <span>(we read it)</span></label><input id="fWebsite" maxlength="300" placeholder="e.g. zappy.in"></div>
+        </div>
+        <div class="two">
+          <div class="q"><label for="fObjective">What do you want most?</label><select id="fObjective"><option value="awareness">More people know us</option><option value="engagement">More likes, shares and comments</option><option value="followers">More followers</option><option value="sales">More sales</option><option value="launch">Launch something new</option></select></div>
+          <div class="q"><label for="fLanguage">Language</label><select id="fLanguage"><option>English</option><option>Hindi</option><option>Tamil</option><option>Telugu</option><option>Bengali</option><option>Marathi</option><option>Kannada</option><option>Malayalam</option><option>Gujarati</option></select></div>
+        </div>
+        <div class="q"><label>How should it sound?</label>
+          <div class="pills multi" id="fTone"><button type="button" data-v="absurd">Funny</button><button type="button" data-v="relatable">Relatable</button><button type="button" data-v="nostalgic">Nostalgic</button><button type="button" data-v="roast">Savage</button><button type="button" data-v="dramatic">Dramatic</button><button type="button" data-v="internet">Internet</button><button type="button" data-v="wholesome">Warm</button></div></div>
+        <div class="q"><label>Posts you want <span>(up to 4)</span></label>
+          <div class="pills multi" id="fTypes"><button type="button" data-v="product">Product</button><button type="button" data-v="meme">Memes</button><button type="button" data-v="tips">Tips</button><button type="button" data-v="story">Customer stories</button><button type="button" data-v="offer">Offers</button><button type="button" data-v="bts">Behind the scenes</button><button type="button" data-v="festive">Festive</button></div></div>
+        <div class="q"><label>Post styles <span>(up to 3)</span></label>
+          <div class="pills multi" id="fStyles"><button type="button" data-v="bold">Bold</button><button type="button" data-v="editorial">Editorial</button><button type="button" data-v="noir">Noir</button><button type="button" data-v="cover">Cover</button><button type="button" data-v="tweet">Social post</button><button type="button" data-v="chat">Chat</button><button type="button" data-v="swiss">Swiss</button><button type="button" data-v="mesh">Glow</button></div></div>
+        <div class="two">
+          <label class="drop"><input type="file" accept="image/*" data-kind="logo" hidden><span class="dz-in"><b>Logo</b><small>tap to add</small></span></label>
+          <label class="drop"><input type="file" accept="image/*" data-kind="product" hidden><span class="dz-in"><b>Product photo</b><small>tap to add</small></span></label>
+        </div>
+      </div>
+    </details>
+    <p class="form-err" id="formErr" hidden></p>
+    <button class="go-btn" type="submit" id="brandGo">Add brand</button>
+  </form>
+</div>
+
+<div class="modal" id="ask" role="alertdialog" aria-modal="true" aria-labelledby="askT">
+  <div class="modal-card ask"><h2 id="askT"></h2><p id="askP"></p><div class="ask-acts"><button class="btn" id="askNo">Keep it</button><button class="btn danger" id="askYes"></button></div></div>
+</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/SplitText.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/core.js"></script>
+<script src="js/phone.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/hq.js"></script>
+</body>
+</html>

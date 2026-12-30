@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brand HQ · Nukkad</title>
+<meta name="theme-color" content="#0d0c0a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%230d0c0a%22/%3E%3Ctext x=%2216%22 y=%2223%22 text-anchor=%22middle%22 font-family=%22Georgia%22 font-style=%22italic%22 font-size=%2222%22 fill=%22%23d0643a%22%3En%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Devanagari:wght@500&family=Noto+Sans+Tamil:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/live.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/project.css">
+<link rel="stylesheet" href="css/hq.css">
+<link rel="stylesheet" href="css/mobile.css">
+</head>
+<body class="has-cursor" data-smooth="off">
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"><span></span></div>
+<div class="wipe" id="wipe" aria-hidden="true"></div>
+
+<div class="hq">
+  <aside class="side">
+    <a class="logo" href="index.html" data-wipe><span>nukk<i>a</i>d</span></a>
+    <div class="side-h mono">Your brands</div>
+    <div id="brandList" class="brand-list"></div>
+    <button class="new-brand" id="newBrandBtn">+ Add a brand</button>
+    <div class="side-foot">
+      <div class="mono dim" style="font-size:10px;letter-spacing:.1em">ENGINE</div>
+      <div id="engineInfo" class="dim" style="font-size:13px;margin-top:4px">…</div>
+      <a href="studio.html" class="dim" style="font-size:13px;display:block;margin-top:14px">Quick one-off campaign →</a>
+    </div>
+  </aside>
+
+  <main class="main" id="main">
+    <!-- empty state -->
+    <section class="empty-hq" id="emptyHq">
+      <span class="eyebrow"><i></i>Brand HQ</span>
+      <h1>Your always-on <em>marketing team.</em></h1>
+      <p>Add a brand once. Nukkad learns it, studies its audience's culture, watches the market — and every time you say <b>POST</b>, it finds the best opportunity, makes the campaign, checks it, and learns from the results.</p>
+      <button class="cta big" id="emptyNew">Add your first brand →</button>
+    </section>
+
+    <!-- brand view -->
+    <section class="bview" id="bview" hidden>
+      <header class="bhead">
+        <div class="bhead-l">
+          <div class="mono dim" id="bMeta"></div>
+          <h1 id="bName"></h1>
+          <p class="bpos" id="bPos"></p>
+        </div>
+        <div class="bhead-r">
+          <label class="auto"><input type="checkbox" id="autoToggle"><span class="sw"></span><span><b>Autopilot</b><small id="autoNote">Drafts campaigns for approval</small></span></label>
+        </div>
+      </header>
+
+      <form class="cmd" id="cmdForm" autocomplete="off">
+        <span class="cmd-prompt mono">›</span>
+        <input id="cmdInput" placeholder="Type a command — POST · POST for the Diwali sale · REFRESH · REPORT" maxlength="400">
+        <button type="submit" class="cmd-go" id="cmdGo">POST</button>
+      </form>
+      <div class="cmd-hints mono"><button data-cmd="POST">POST</button><button data-cmd="POST something festive">POST something festive</button><button data-cmd="REFRESH">REFRESH intelligence</button><button data-cmd="REPORT">REPORT</button></div>
+
+      <!-- live run -->
+      <section class="run" id="run" hidden>
+        <div class="run-h"><h2 id="runTitle">Working on it</h2><span class="mono dim" id="runTime"></span></div>
+        <ol class="steps" id="steps"></ol>
+        <div id="runBody"></div>
+      </section>
+
+      <div class="grid">
+        <section class="card wide" id="cWorks"><h3>What's working <em>for this brand</em></h3><div id="works"></div></section>
+        <section class="card wide" id="cPosts"><h3>Campaigns <em>&amp; results</em></h3><div id="posts"></div></section>
+        <section class="card" id="cBrain"><h3>Brand <em>brain</em></h3><div id="brain"></div></section>
+        <section class="card" id="cCulture"><h3>Audience <em>culture</em></h3><div id="culture"></div></section>
+        <section class="card wide" id="cWatch"><h3>Market <em>watch</em></h3><div id="watch"></div></section>
+        <section class="card wide" id="cAuto"><h3>Autopilot <em>log</em></h3><div id="autolog"></div></section>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- new brand -->
+<div class="modal" id="modal">
+  <form class="modal-card form-card" id="brandForm" autocomplete="off">
+    <div class="modal-h"><h2>Add a <em>brand</em></h2><button type="button" id="modalClose" aria-label="Close">✕</button></div>
+    <div class="q import" id="importRow" hidden><label>From your campaigns <span>(one click fills the form)</span></label><div class="pills" id="importPills"></div></div>
+    <div class="two">
+      <div class="q"><label for="fBrand">Brand name</label><input id="fBrand" required maxlength="60" placeholder="e.g. Zappy"></div>
+      <div class="q"><label for="fProduct">What do you sell?</label><input id="fProduct" required maxlength="200" placeholder="e.g. 10-minute grocery delivery"></div>
+    </div>
+    <div class="q"><label for="fTruth">What's the best thing about it?</label><input id="fTruth" required maxlength="200" placeholder="e.g. groceries in 10 minutes"></div>
+    <div class="two">
+      <div class="q"><label for="fAudience">Who is it for?</label><input id="fAudience" maxlength="160" placeholder="e.g. busy young professionals"></div>
+      <div class="q"><label for="fRegion">Where are they? <span>(region, urban/rural)</span></label><input id="fRegion" maxlength="120" placeholder="e.g. Bengaluru & Pune, urban"></div>
+    </div>
+    <div class="two">
+      <div class="q"><label for="fObjective">Growth goal</label><select id="fObjective"><option value="awareness">Awareness</option><option value="engagement">Engagement</option><option value="followers">Followers</option><option value="sales">Sales</option><option value="launch">Product launch</option></select></div>
+      <div class="q"><label for="fLanguage">Language</label><select id="fLanguage"><option>Hinglish</option><option>English</option><option>Hindi</option><option>Tamil</option><option>Telugu</option><option>Bengali</option><option>Marathi</option><option>Kannada</option><option>Malayalam</option><option>Gujarati</option></select></div>
+    </div>
+    <div class="q"><label>Brand personality <span>(pick any)</span></label>
+      <div class="pills multi" id="fTone"><button type="button" data-v="absurd">😂 Funny</button><button type="button" data-v="relatable" class="on">🙋 Relatable</button><button type="button" data-v="nostalgic">📼 Nostalgic</button><button type="button" data-v="roast">🔥 Savage</button><button type="button" data-v="dramatic">🎭 Dramatic</button><button type="button" data-v="wholesome">🤗 Warm</button></div></div>
+    <div class="q"><label for="fProof">Real proof <span>(reviews, ratings, numbers — we only use what you write)</span></label><input id="fProof" maxlength="400" placeholder="e.g. 4.4★ from 10,000 ratings · delivers in 10 min in 6 cities"></div>
+    <div class="two">
+      <div class="q"><label for="fPrice">Price <span>(optional)</span></label><input id="fPrice" maxlength="120" placeholder="e.g. free delivery above ₹199"></div>
+      <div class="q"><label for="fOffer">Current offer <span>(optional)</span></label><input id="fOffer" maxlength="200" placeholder="e.g. ₹100 off first order"></div>
+    </div>
+    <div class="q"><label>Posts you want <span>(up to 4)</span></label>
+      <div class="pills multi" id="fTypes"><button type="button" data-v="product" class="on">Product</button><button type="button" data-v="meme" class="on">Memes</button><button type="button" data-v="tips" class="on">Tips</button><button type="button" data-v="story">Customer stories</button><button type="button" data-v="offer">Offers</button><button type="button" data-v="bts">Behind the scenes</button><button type="button" data-v="festive">Festive</button></div></div>
+    <div class="q"><label>Post styles <span>(see them live in the studio)</span></label>
+      <div class="pills multi" id="fStyles"><button type="button" data-v="bold" class="on">Bold</button><button type="button" data-v="editorial" class="on">Editorial</button><button type="button" data-v="noir">Noir</button><button type="button" data-v="cover">Cover</button><button type="button" data-v="tweet">Social post</button><button type="button" data-v="chat">Chat</button><button type="button" data-v="swiss">Swiss</button><button type="button" data-v="mesh">Glow</button></div></div>
+    <div class="q"><label for="fWebsite">Website <span>(optional — we read it)</span></label><input id="fWebsite" maxlength="300" placeholder="e.g. zappy.in"></div>
+    <div class="two">
+      <label class="drop"><input type="file" accept="image/*" data-kind="logo" hidden><span class="dz-in"><b>Logo</b><small>optional</small></span></label>
+      <label class="drop"><input type="file" accept="image/*" data-kind="product" hidden><span class="dz-in"><b>Product photo</b><small>optional</small></span></label>
+    </div>
+    <button class="go-btn" type="submit" id="brandGo">Add brand &amp; start learning →</button>
+  </form>
+</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/SplitText.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/core.js"></script>
+<script src="js/phone.js"></script>
+<script src="js/hq.js"></script>
+</body>
+</html>

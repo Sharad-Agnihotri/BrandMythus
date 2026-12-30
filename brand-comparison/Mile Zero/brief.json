@@ -1,0 +1,397 @@
+{
+  "kit": {
+    "brand": {},
+    "posts": [
+      {
+        "type": "product",
+        "headline": "Outrun the dawn.",
+        "sub": "Saturday  /  5:30 AM",
+        "scene_file": "scene-0.jpg"
+      }
+    ],
+    "idea": {
+      "line": "Outrun the dawn."
+    },
+    "worlds": [
+      {
+        "name": "Midnight Sprint",
+        "why": "Translates the client\u2019s gritty wet\u2011zebra\u2011cross street shot into a repeatable visual system that lets the runner dominate the upper half and the oversized Anton headline command the",
+        "house": false,
+        "dl": {
+          "grounds": [
+            "paper",
+            "main",
+            "accent"
+          ],
+          "bg": "gradient",
+          "texture": "grain",
+          "graphic": "none",
+          "photo": "rect",
+          "treat": "mono",
+          "scale": "huge",
+          "align": "left",
+          "radius": 0,
+          "corners": false,
+          "em": "color",
+          "line": "Outrun the dawn.",
+          "accent": null,
+          "signature": "shadow\u2011long\u2011cross",
+          "hideAction": true
+        },
+        "type": "swiss",
+        "fonts": {
+          "head": "Anton",
+          "hw": 400,
+          "body": "Inter Tight",
+          "caps": true,
+          "lh": 0.96,
+          "track": 0.0
+        },
+        "surface": "clean",
+        "pal": {
+          "paper": "#F6F6F6",
+          "ink": "#101010",
+          "main": "#333333",
+          "accent": "#999999",
+          "second": "#DADADA"
+        },
+        "motifs": [
+          {
+            "n": "city",
+            "f": "M240,208h-8V88a8,8,0,0,0-8-8H160a8,8,0,0,0-8,8v40H104V40a8,8,0,0,0-8-8H32a8,8,0,0,0-8,8V208H16a8,8,0,0,0,0,16H240a8,8,0,0,0,0-16ZM72,184a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Zm0-48a8,8,0,0,1-16,0V120a8,8,0,0,1,16,0Zm0-48a8,8,0,0,1-16,0V72a8,8,0,0,1,16,0Zm64,96a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Zm64,0a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Zm0-48a8,8,0,0,1-16,0V120a8,8,0,0,1,16,0Z",
+            "b": "M240,204h-4V88a12,12,0,0,0-12-12H152a12,12,0,0,0-12,12v36H116V40a12,12,0,0,0-12-12H32A12,12,0,0,0,20,40V204H16a12,12,0,0,0,0,24H240a12,12,0,0,0,0-24ZM164,100h48V204H164Zm-24,48v56H116V148ZM44,52H92V204H44ZM80,76v8a12,12,0,0,1-24,0V76a12,12,0,0,1,24,0Zm0,48v8a12,12,0,0,1-24,0v-8a12,12,0,0,1,24,0Zm0,48v8a12,12,0,0,1-24,0v-8a12,12,0,0,1,24,0Zm96,8v-8a12,12,0,0,1,24,0v8a12,12,0,0,1-24,0Zm0-48v-8a12,12,0,0,1,24,0v8a12,12,0,0,1-24,0Z"
+          },
+          {
+            "n": "star",
+            "f": "M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z",
+            "b": "M243,96a20.33,20.33,0,0,0-17.74-14l-56.59-4.57L146.83,24.62a20.36,20.36,0,0,0-37.66,0L87.35,77.44,30.76,82A20.45,20.45,0,0,0,19.1,117.88l43.18,37.24-13.2,55.7A20.37,20.37,0,0,0,79.57,233L128,203.19,176.43,233a20.39,20.39,0,0,0,30.49-22.15l-13.2-55.7,43.18-37.24A20.43,20.43,0,0,0,243,96ZM172.53,141.7a12,12,0,0,0-3.84,11.86L181.58,208l-47.29-29.08a12,12,0,0,0-12.58,0L74.42,208l12.89-54.4a12,12,0,0,0-3.84-11.86L41.2,105.24l55.4-4.47a12,12,0,0,0,10.13-7.38L128,41.89l21.27,51.5a12,12,0,0,0,10.13,7.38l55.4,4.47Z"
+          },
+          {
+            "n": "sparkle",
+            "f": "M208,144a15.78,15.78,0,0,1-10.42,14.94L146,178l-19,51.62a15.92,15.92,0,0,1-29.88,0L78,178l-51.62-19a15.92,15.92,0,0,1,0-29.88L78,110l19-51.62a15.92,15.92,0,0,1,29.88,0L146,110l51.62,19A15.78,15.78,0,0,1,208,144ZM152,48h16V64a8,8,0,0,0,16,0V48h16a8,8,0,0,0,0-16H184V16a8,8,0,0,0-16,0V32H152a8,8,0,0,0,0,16Zm88,32h-8V72a8,8,0,0,0-16,0v8h-8a8,8,0,0,0,0,16h8v8a8,8,0,0,0,16,0V96h8a8,8,0,0,0,0-16Z",
+            "b": "M199,125.31l-49.88-18.39L130.69,57a19.92,19.92,0,0,0-37.38,0L74.92,106.92,25,125.31a19.92,19.92,0,0,0,0,37.38l49.88,18.39L93.31,231a19.92,19.92,0,0,0,37.38,0l18.39-49.88L199,162.69a19.92,19.92,0,0,0,0-37.38Zm-63.38,35.16a12,12,0,0,0-7.11,7.11L112,212.28l-16.47-44.7a12,12,0,0,0-7.11-7.11L43.72,144l44.7-16.47a12,12,0,0,0,7.11-7.11L112,75.72l16.47,44.7a12,12,0,0,0,7.11,7.11L180.28,144ZM140,40a12,12,0,0,1,12-12h12V16a12,12,0,0,1,24,0V28h12a12,12,0,0,1,0,24H188V64a12,12,0,0,1-24,0V52H152A12,12,0,0,1,140,40ZM252,88a12,12,0,0,1-12,12h-4v4a12,12,0,0,1-24,0v-4h-4a12,12,0,0,1,0-24h4V72a12,12,0,0,1,24,0v4h4A12,12,0,0,1,252,88Z"
+          }
+        ],
+        "pattern": "none",
+        "treat": "full",
+        "mask": "rect",
+        "shape": "square",
+        "em": "color",
+        "ring": false,
+        "forms": {
+          "product": "dz_product"
+        },
+        "sets": {
+          "cover": [
+            "dz_poster",
+            "dz_giant"
+          ],
+          "point": [
+            "dz_swiss",
+            "dz_card",
+            "dz_tip"
+          ],
+          "stat": [
+            "dz_giant"
+          ],
+          "quote": [
+            "dz_quote"
+          ],
+          "chat": [
+            "dz_chat"
+          ],
+          "product": [
+            "dz_product",
+            "dz_split",
+            "dz_bento"
+          ],
+          "cta": [
+            "dz_poster",
+            "dz_stack",
+            "dz_type"
+          ]
+        },
+        "motion": [
+          "blinds",
+          "shift"
+        ],
+        "object": "sheet",
+        "seed": 33,
+        "photo_style": "35mm film\u2011style shot, high angle, early morning light reflecting off wet pavement, long runner shadow stretching toward the horizon, high contrast grainy monochrome.",
+        "screen": "",
+        "boards": {
+          "product": {
+            "mode": "bleed",
+            "copy": "bottom",
+            "align": "left",
+            "scene": "A lone runner in a sleek black technical tee and reflective shorts sprints across a rain\u2011slicked zebra crossing at a steep 45\u00b0 angle. The camera is positioned high above the crossing, capturing the wet pavement glistening with streetlights. The runner\u2019s long shadow stretches toward the viewer, while distant city skyscrapers are reduced to",
+            "share": 0.43,
+            "frame": null,
+            "imageOnly": false,
+            "inset": 0.03,
+            "scale": 0.19,
+            "ground": "paper"
+          }
+        },
+        "art_note": "Full bleed monochrome street photograph of a runner sprinting across a wet zebra crossing, high angle, long shadow, gritty 35mm grain. Keep the runner in the upper half. Oversized white Anton headline at the bottom left. No CTA.",
+        "subject": "City running club",
+        "exclude": ""
+      },
+      {
+        "name": "Alternate crop",
+        "why": "Same art direction, with a different balance of image and type.",
+        "house": false,
+        "dl": {
+          "grounds": [
+            "paper",
+            "main",
+            "accent"
+          ],
+          "bg": "gradient",
+          "texture": "grain",
+          "graphic": "none",
+          "photo": "rect",
+          "treat": "mono",
+          "scale": "huge",
+          "align": "left",
+          "radius": 0,
+          "corners": false,
+          "em": "color",
+          "line": "Outrun the dawn.",
+          "accent": null,
+          "signature": "shadow\u2011long\u2011cross",
+          "hideAction": true
+        },
+        "type": "swiss",
+        "fonts": {
+          "head": "Anton",
+          "hw": 400,
+          "body": "Inter Tight",
+          "caps": true,
+          "lh": 0.96,
+          "track": 0.0
+        },
+        "surface": "clean",
+        "pal": {
+          "paper": "#F6F6F6",
+          "ink": "#101010",
+          "main": "#333333",
+          "accent": "#999999",
+          "second": "#DADADA"
+        },
+        "motifs": [
+          {
+            "n": "city",
+            "f": "M240,208h-8V88a8,8,0,0,0-8-8H160a8,8,0,0,0-8,8v40H104V40a8,8,0,0,0-8-8H32a8,8,0,0,0-8,8V208H16a8,8,0,0,0,0,16H240a8,8,0,0,0,0-16ZM72,184a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Zm0-48a8,8,0,0,1-16,0V120a8,8,0,0,1,16,0Zm0-48a8,8,0,0,1-16,0V72a8,8,0,0,1,16,0Zm64,96a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Zm64,0a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Zm0-48a8,8,0,0,1-16,0V120a8,8,0,0,1,16,0Z",
+            "b": "M240,204h-4V88a12,12,0,0,0-12-12H152a12,12,0,0,0-12,12v36H116V40a12,12,0,0,0-12-12H32A12,12,0,0,0,20,40V204H16a12,12,0,0,0,0,24H240a12,12,0,0,0,0-24ZM164,100h48V204H164Zm-24,48v56H116V148ZM44,52H92V204H44ZM80,76v8a12,12,0,0,1-24,0V76a12,12,0,0,1,24,0Zm0,48v8a12,12,0,0,1-24,0v-8a12,12,0,0,1,24,0Zm0,48v8a12,12,0,0,1-24,0v-8a12,12,0,0,1,24,0Zm96,8v-8a12,12,0,0,1,24,0v8a12,12,0,0,1-24,0Zm0-48v-8a12,12,0,0,1,24,0v8a12,12,0,0,1-24,0Z"
+          },
+          {
+            "n": "star",
+            "f": "M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z",
+            "b": "M243,96a20.33,20.33,0,0,0-17.74-14l-56.59-4.57L146.83,24.62a20.36,20.36,0,0,0-37.66,0L87.35,77.44,30.76,82A20.45,20.45,0,0,0,19.1,117.88l43.18,37.24-13.2,55.7A20.37,20.37,0,0,0,79.57,233L128,203.19,176.43,233a20.39,20.39,0,0,0,30.49-22.15l-13.2-55.7,43.18-37.24A20.43,20.43,0,0,0,243,96ZM172.53,141.7a12,12,0,0,0-3.84,11.86L181.58,208l-47.29-29.08a12,12,0,0,0-12.58,0L74.42,208l12.89-54.4a12,12,0,0,0-3.84-11.86L41.2,105.24l55.4-4.47a12,12,0,0,0,10.13-7.38L128,41.89l21.27,51.5a12,12,0,0,0,10.13,7.38l55.4,4.47Z"
+          },
+          {
+            "n": "sparkle",
+            "f": "M208,144a15.78,15.78,0,0,1-10.42,14.94L146,178l-19,51.62a15.92,15.92,0,0,1-29.88,0L78,178l-51.62-19a15.92,15.92,0,0,1,0-29.88L78,110l19-51.62a15.92,15.92,0,0,1,29.88,0L146,110l51.62,19A15.78,15.78,0,0,1,208,144ZM152,48h16V64a8,8,0,0,0,16,0V48h16a8,8,0,0,0,0-16H184V16a8,8,0,0,0-16,0V32H152a8,8,0,0,0,0,16Zm88,32h-8V72a8,8,0,0,0-16,0v8h-8a8,8,0,0,0,0,16h8v8a8,8,0,0,0,16,0V96h8a8,8,0,0,0,0-16Z",
+            "b": "M199,125.31l-49.88-18.39L130.69,57a19.92,19.92,0,0,0-37.38,0L74.92,106.92,25,125.31a19.92,19.92,0,0,0,0,37.38l49.88,18.39L93.31,231a19.92,19.92,0,0,0,37.38,0l18.39-49.88L199,162.69a19.92,19.92,0,0,0,0-37.38Zm-63.38,35.16a12,12,0,0,0-7.11,7.11L112,212.28l-16.47-44.7a12,12,0,0,0-7.11-7.11L43.72,144l44.7-16.47a12,12,0,0,0,7.11-7.11L112,75.72l16.47,44.7a12,12,0,0,0,7.11,7.11L180.28,144ZM140,40a12,12,0,0,1,12-12h12V16a12,12,0,0,1,24,0V28h12a12,12,0,0,1,0,24H188V64a12,12,0,0,1-24,0V52H152A12,12,0,0,1,140,40ZM252,88a12,12,0,0,1-12,12h-4v4a12,12,0,0,1-24,0v-4h-4a12,12,0,0,1,0-24h4V72a12,12,0,0,1,24,0v4h4A12,12,0,0,1,252,88Z"
+          }
+        ],
+        "pattern": "none",
+        "treat": "full",
+        "mask": "rect",
+        "shape": "square",
+        "em": "color",
+        "ring": false,
+        "forms": {
+          "product": "dz_product"
+        },
+        "sets": {
+          "cover": [
+            "dz_poster",
+            "dz_giant"
+          ],
+          "point": [
+            "dz_swiss",
+            "dz_card",
+            "dz_tip"
+          ],
+          "stat": [
+            "dz_giant"
+          ],
+          "quote": [
+            "dz_quote"
+          ],
+          "chat": [
+            "dz_chat"
+          ],
+          "product": [
+            "dz_product",
+            "dz_split",
+            "dz_bento"
+          ],
+          "cta": [
+            "dz_poster",
+            "dz_stack",
+            "dz_type"
+          ]
+        },
+        "motion": [
+          "blinds",
+          "shift"
+        ],
+        "object": "sheet",
+        "seed": 33,
+        "photo_style": "35mm film\u2011style shot, high angle, early morning light reflecting off wet pavement, long runner shadow stretching toward the horizon, high contrast grainy monochrome.",
+        "screen": "",
+        "boards": {
+          "product": {
+            "mode": "bleed",
+            "copy": "bottom",
+            "align": "left",
+            "scene": "A lone runner in a sleek black technical tee and reflective shorts sprints across a rain\u2011slicked zebra crossing at a steep 45\u00b0 angle. The camera is positioned high above the crossing, capturing the wet pavement glistening with streetlights. The runner\u2019s long shadow stretches toward the viewer, while distant city skyscrapers are reduced to",
+            "share": 0.51,
+            "frame": null,
+            "imageOnly": false,
+            "inset": 0.03,
+            "scale": 0.24,
+            "ground": "paper"
+          }
+        },
+        "art_note": "Full bleed monochrome street photograph of a runner sprinting across a wet zebra crossing, high angle, long shadow, gritty 35mm grain. Keep the runner in the upper half. Oversized white Anton headline at the bottom left. No CTA.",
+        "subject": "City running club",
+        "exclude": ""
+      },
+      {
+        "name": "Alternate rhythm",
+        "why": "Same art direction, with a different balance of image and type.",
+        "house": false,
+        "dl": {
+          "grounds": [
+            "paper",
+            "main",
+            "accent"
+          ],
+          "bg": "gradient",
+          "texture": "grain",
+          "graphic": "none",
+          "photo": "rect",
+          "treat": "mono",
+          "scale": "huge",
+          "align": "left",
+          "radius": 0,
+          "corners": false,
+          "em": "color",
+          "line": "Outrun the dawn.",
+          "accent": null,
+          "signature": "shadow\u2011long\u2011cross",
+          "hideAction": true
+        },
+        "type": "swiss",
+        "fonts": {
+          "head": "Anton",
+          "hw": 400,
+          "body": "Inter Tight",
+          "caps": true,
+          "lh": 0.96,
+          "track": 0.0
+        },
+        "surface": "clean",
+        "pal": {
+          "paper": "#F6F6F6",
+          "ink": "#101010",
+          "main": "#333333",
+          "accent": "#999999",
+          "second": "#DADADA"
+        },
+        "motifs": [
+          {
+            "n": "city",
+            "f": "M240,208h-8V88a8,8,0,0,0-8-8H160a8,8,0,0,0-8,8v40H104V40a8,8,0,0,0-8-8H32a8,8,0,0,0-8,8V208H16a8,8,0,0,0,0,16H240a8,8,0,0,0,0-16ZM72,184a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Zm0-48a8,8,0,0,1-16,0V120a8,8,0,0,1,16,0Zm0-48a8,8,0,0,1-16,0V72a8,8,0,0,1,16,0Zm64,96a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Zm64,0a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Zm0-48a8,8,0,0,1-16,0V120a8,8,0,0,1,16,0Z",
+            "b": "M240,204h-4V88a12,12,0,0,0-12-12H152a12,12,0,0,0-12,12v36H116V40a12,12,0,0,0-12-12H32A12,12,0,0,0,20,40V204H16a12,12,0,0,0,0,24H240a12,12,0,0,0,0-24ZM164,100h48V204H164Zm-24,48v56H116V148ZM44,52H92V204H44ZM80,76v8a12,12,0,0,1-24,0V76a12,12,0,0,1,24,0Zm0,48v8a12,12,0,0,1-24,0v-8a12,12,0,0,1,24,0Zm0,48v8a12,12,0,0,1-24,0v-8a12,12,0,0,1,24,0Zm96,8v-8a12,12,0,0,1,24,0v8a12,12,0,0,1-24,0Zm0-48v-8a12,12,0,0,1,24,0v8a12,12,0,0,1-24,0Z"
+          },
+          {
+            "n": "star",
+            "f": "M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z",
+            "b": "M243,96a20.33,20.33,0,0,0-17.74-14l-56.59-4.57L146.83,24.62a20.36,20.36,0,0,0-37.66,0L87.35,77.44,30.76,82A20.45,20.45,0,0,0,19.1,117.88l43.18,37.24-13.2,55.7A20.37,20.37,0,0,0,79.57,233L128,203.19,176.43,233a20.39,20.39,0,0,0,30.49-22.15l-13.2-55.7,43.18-37.24A20.43,20.43,0,0,0,243,96ZM172.53,141.7a12,12,0,0,0-3.84,11.86L181.58,208l-47.29-29.08a12,12,0,0,0-12.58,0L74.42,208l12.89-54.4a12,12,0,0,0-3.84-11.86L41.2,105.24l55.4-4.47a12,12,0,0,0,10.13-7.38L128,41.89l21.27,51.5a12,12,0,0,0,10.13,7.38l55.4,4.47Z"
+          },
+          {
+            "n": "sparkle",
+            "f": "M208,144a15.78,15.78,0,0,1-10.42,14.94L146,178l-19,51.62a15.92,15.92,0,0,1-29.88,0L78,178l-51.62-19a15.92,15.92,0,0,1,0-29.88L78,110l19-51.62a15.92,15.92,0,0,1,29.88,0L146,110l51.62,19A15.78,15.78,0,0,1,208,144ZM152,48h16V64a8,8,0,0,0,16,0V48h16a8,8,0,0,0,0-16H184V16a8,8,0,0,0-16,0V32H152a8,8,0,0,0,0,16Zm88,32h-8V72a8,8,0,0,0-16,0v8h-8a8,8,0,0,0,0,16h8v8a8,8,0,0,0,16,0V96h8a8,8,0,0,0,0-16Z",
+            "b": "M199,125.31l-49.88-18.39L130.69,57a19.92,19.92,0,0,0-37.38,0L74.92,106.92,25,125.31a19.92,19.92,0,0,0,0,37.38l49.88,18.39L93.31,231a19.92,19.92,0,0,0,37.38,0l18.39-49.88L199,162.69a19.92,19.92,0,0,0,0-37.38Zm-63.38,35.16a12,12,0,0,0-7.11,7.11L112,212.28l-16.47-44.7a12,12,0,0,0-7.11-7.11L43.72,144l44.7-16.47a12,12,0,0,0,7.11-7.11L112,75.72l16.47,44.7a12,12,0,0,0,7.11,7.11L180.28,144ZM140,40a12,12,0,0,1,12-12h12V16a12,12,0,0,1,24,0V28h12a12,12,0,0,1,0,24H188V64a12,12,0,0,1-24,0V52H152A12,12,0,0,1,140,40ZM252,88a12,12,0,0,1-12,12h-4v4a12,12,0,0,1-24,0v-4h-4a12,12,0,0,1,0-24h4V72a12,12,0,0,1,24,0v4h4A12,12,0,0,1,252,88Z"
+          }
+        ],
+        "pattern": "none",
+        "treat": "full",
+        "mask": "rect",
+        "shape": "square",
+        "em": "color",
+        "ring": false,
+        "forms": {
+          "product": "dz_product"
+        },
+        "sets": {
+          "cover": [
+            "dz_poster",
+            "dz_giant"
+          ],
+          "point": [
+            "dz_swiss",
+            "dz_card",
+            "dz_tip"
+          ],
+          "stat": [
+            "dz_giant"
+          ],
+          "quote": [
+            "dz_quote"
+          ],
+          "chat": [
+            "dz_chat"
+          ],
+          "product": [
+            "dz_product",
+            "dz_split",
+            "dz_bento"
+          ],
+          "cta": [
+            "dz_poster",
+            "dz_stack",
+            "dz_type"
+          ]
+        },
+        "motion": [
+          "blinds",
+          "shift"
+        ],
+        "object": "sheet",
+        "seed": 33,
+        "photo_style": "35mm film\u2011style shot, high angle, early morning light reflecting off wet pavement, long runner shadow stretching toward the horizon, high contrast grainy monochrome.",
+        "screen": "",
+        "boards": {
+          "product": {
+            "mode": "bleed",
+            "copy": "bottom",
+            "align": "left",
+            "scene": "A lone runner in a sleek black technical tee and reflective shorts sprints across a rain\u2011slicked zebra crossing at a steep 45\u00b0 angle. The camera is positioned high above the crossing, capturing the wet pavement glistening with streetlights. The runner\u2019s long shadow stretches toward the viewer, while distant city skyscrapers are reduced to",
+            "share": 0.42,
+            "frame": null,
+            "imageOnly": false,
+            "inset": 0.03,
+            "scale": 0.1482,
+            "ground": "paper"
+          }
+        },
+        "art_note": "Full bleed monochrome street photograph of a runner sprinting across a wet zebra crossing, high angle, long shadow, gritty 35mm grain. Keep the runner in the upper half. Oversized white Anton headline at the bottom left. No CTA.",
+        "subject": "City running club",
+        "exclude": ""
+      }
+    ]
+  },
+  "brief": {
+    "brand": "Mile Zero",
+    "product": "City running club",
+    "look": "Full bleed monochrome street photograph of a runner sprinting across a wet zebra crossing, high angle, long shadow, gritty 35mm grain. Keep the runner in the upper half. Oversized white Anton headline at the bottom left. No CTA.",
+    "photo_mode": "scene"
+  },
+  "rid": "proof-6b9a700b5894"
+}

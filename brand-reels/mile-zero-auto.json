@@ -1,0 +1,404 @@
+{
+  "doc": {
+    "v": 1,
+    "run_id": "automatic-mile-zero",
+    "brand": {
+      "name": "MILE ZERO",
+      "handle": "@milezero",
+      "colors": [
+        "#c5dca6",
+        "#121615",
+        "#f8f8ed"
+      ],
+      "logo": null,
+      "logo_colors": [],
+      "product": null,
+      "cutout": null
+    },
+    "language": "English",
+    "look": {
+      "theme": "tweet",
+      "world": 0,
+      "fonts": "auto",
+      "palette": [
+        "#c5dca6",
+        "#121615",
+        "#f8f8ed"
+      ],
+      "aspect": "4:5"
+    },
+    "posts": [
+      {
+        "id": "p0-630",
+        "kind": "point",
+        "type": "",
+        "kicker": "",
+        "title": "Simply MILE ZERO.",
+        "body": "MILE ZERO. Handmade.",
+        "img": null,
+        "theme": "bold",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true,
+        "single": true,
+        "cta": "Saturday   /   5:30 AM",
+        "caption": "#ad MILE ZERO. Handmade.",
+        "options": []
+      },
+      {
+        "id": "p1-630",
+        "kind": "point",
+        "type": "",
+        "kicker": "",
+        "title": "Handmade",
+        "body": "Made for people who would love this product.",
+        "img": null,
+        "theme": "editorial",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true,
+        "single": true,
+        "cta": "Shop now",
+        "caption": "#ad MILE ZERO. Handmade.",
+        "options": []
+      },
+      {
+        "id": "p2-630",
+        "kind": "point",
+        "type": "",
+        "kicker": "",
+        "title": "Is there an easier way?",
+        "body": "Yes. MILE ZERO.",
+        "img": null,
+        "theme": "tweet",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true,
+        "single": true,
+        "cta": "",
+        "caption": "#ad MILE ZERO. Handmade.",
+        "options": []
+      },
+      {
+        "id": "p3-630",
+        "kind": "point",
+        "type": "",
+        "kicker": "",
+        "title": "Meet MILE ZERO.",
+        "body": "Handmade",
+        "img": null,
+        "theme": "noir",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true,
+        "single": true,
+        "cta": "Swipe up",
+        "caption": "#ad MILE ZERO. Handmade.",
+        "options": []
+      }
+    ],
+    "carousel": [
+      {
+        "id": "s0-630",
+        "kind": "cover",
+        "kicker": "The obvious choice",
+        "title": "Simply MILE ZERO.",
+        "body": "",
+        "img": null,
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true,
+        "wants": "photo"
+      },
+      {
+        "id": "s1-630",
+        "kind": "point",
+        "kicker": "",
+        "title": "One more.",
+        "body": "",
+        "img": null,
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true
+      },
+      {
+        "id": "s2-630",
+        "kind": "product",
+        "kicker": "MILE ZERO",
+        "title": "Handmade",
+        "body": "Made for people who would love this product.",
+        "img": null,
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true,
+        "wants": "photo"
+      },
+      {
+        "id": "s3-630",
+        "kind": "cta",
+        "kicker": "MILE ZERO",
+        "title": "First light.\nFirst mile.",
+        "body": "Saturday   /   5:30 AM",
+        "img": null,
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true
+      }
+    ],
+    "caption": "#ad MILE ZERO. Handmade.",
+    "hashtags": [
+      "#MILEZERO"
+    ],
+    "reel": {
+      "aspect": "9:16",
+      "voice": "none",
+      "mood": "upbeat",
+      "grade": "mono",
+      "pace": "punchy",
+      "captions": false,
+      "bars": false,
+      "storyline": "How MILE ZERO turns daily frustration into quiet confidence for people who would love this product.",
+      "scenes": [
+        {
+          "id": "sc0",
+          "text": "Start the clock.",
+          "vo": "Start the clock.",
+          "role": "hook",
+          "emotion": "curious",
+          "action": "Person waking up in warm soft light before using Running club",
+          "broll": "Running club",
+          "camera": "wide",
+          "dur": null,
+          "visual": {
+            "type": "video",
+            "asset": "clip-ce0454eba989c7",
+            "offset": 1.25,
+            "available": 7.0
+          },
+          "anim": "zoom",
+          "transition": "cut",
+          "stock_auto": true,
+          "focus": {
+            "x": 0.5,
+            "y": 0.4
+          },
+          "stock_query": "stopwatch running"
+        },
+        {
+          "id": "sc1",
+          "text": "",
+          "vo": "",
+          "role": "conflict",
+          "emotion": "tense",
+          "action": "Thoughtful close look at everyday friction without Running club",
+          "broll": "Running club",
+          "camera": "close_up",
+          "dur": null,
+          "visual": {
+            "type": "video",
+            "asset": "clip-745984c7fac67f",
+            "offset": 0.25,
+            "available": 14.0
+          },
+          "anim": "zoom",
+          "transition": "cut",
+          "stock_auto": true,
+          "focus": {
+            "x": 0.24,
+            "y": 0.4
+          },
+          "stock_query": "running track"
+        },
+        {
+          "id": "sc2",
+          "text": "One more.",
+          "vo": "One more.",
+          "role": "twist_hero",
+          "emotion": "hopeful",
+          "action": "Clean natural focus on Running club in use",
+          "broll": "Running club",
+          "camera": "macro",
+          "dur": null,
+          "visual": {
+            "type": "video",
+            "asset": "clip-dbe299d30e7e28",
+            "offset": 2.25,
+            "available": 8.5
+          },
+          "anim": "zoom",
+          "transition": "whip",
+          "stock_auto": true,
+          "focus": {
+            "x": 0.5,
+            "y": 0.4
+          },
+          "stock_query": "running"
+        },
+        {
+          "id": "sc3",
+          "text": "",
+          "vo": "",
+          "role": "payoff",
+          "emotion": "relieved",
+          "action": "Relaxed satisfaction in warm golden light with Running club",
+          "broll": "Running club",
+          "camera": "wide",
+          "dur": null,
+          "visual": {
+            "type": "video",
+            "asset": "clip-8ad7afbafb725f",
+            "offset": 7.0,
+            "available": 3.25
+          },
+          "anim": "zoom",
+          "transition": "cut",
+          "stock_auto": true,
+          "focus": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "stock_query": "running club"
+        },
+        {
+          "id": "sc4",
+          "text": "Run with us.",
+          "vo": "Run with us.",
+          "role": "tagline",
+          "emotion": "warm",
+          "action": "Calm closing hero focus on Running club",
+          "broll": "Running club",
+          "camera": "close_up",
+          "dur": null,
+          "visual": {
+            "type": "color"
+          },
+          "wants": "photo",
+          "anim": "zoom",
+          "transition": "zoom"
+        }
+      ],
+      "end": {
+        "line": "First light.\nFirst mile.",
+        "cta": "Saturday   /   5:30 AM"
+      },
+      "style": "energy",
+      "cameraMove": "snap",
+      "typography": "bold",
+      "target": 10,
+      "letterbox": false,
+      "direction": "Monochrome track session. Open tight on a stopwatch, alternate low angles and close sprints, then show the runners together. Cut on the beat with a single whip. Finish on a pale green club poster.",
+      "focus": "auto"
+    },
+    "library": [
+      {
+        "id": "clip-ce0454eba989c7",
+        "kind": "video",
+        "url": "/library/clip-ce0454eba989c7.mp4",
+        "video": true,
+        "credit": "Woman starting her stopwatch before runn / Mixkit",
+        "source_url": "https://mixkit.co/free-stock-video/woman-starting-her-stopwatch-before-running-32796/",
+        "title": "Woman starting her stopwatch before running"
+      },
+      {
+        "id": "clip-745984c7fac67f",
+        "kind": "video",
+        "url": "/library/clip-745984c7fac67f.mp4",
+        "video": true,
+        "credit": "Pair of man and woman athletes running o / Mixkit",
+        "source_url": "https://mixkit.co/free-stock-video/pair-of-man-and-woman-athletes-running-on-a-track-32813/",
+        "title": "Pair of man and woman athletes running on a track"
+      },
+      {
+        "id": "clip-dbe299d30e7e28",
+        "kind": "video",
+        "url": "/library/clip-dbe299d30e7e28.mp4",
+        "video": true,
+        "credit": "Man jogging on a running track on a sunn / Mixkit",
+        "source_url": "https://mixkit.co/free-stock-video/man-jogging-on-a-running-track-on-a-sunny-day-32799/",
+        "title": "Man jogging on a running track on a sunny day"
+      },
+      {
+        "id": "clip-8ad7afbafb725f",
+        "kind": "video",
+        "url": "/library/clip-8ad7afbafb725f.mp4",
+        "video": true,
+        "credit": "Woman running above the camera on a runn / Mixkit",
+        "source_url": "https://mixkit.co/free-stock-video/woman-running-above-the-camera-on-a-running-track-32807/",
+        "title": "Woman running above the camera on a running track"
+      }
+    ],
+    "queries": [
+      "Running club",
+      "Running club",
+      "Running club",
+      "Running club",
+      "Running club"
+    ],
+    "needs_copy": true,
+    "scene_prompts": [
+      "premium product photo of Running club in a real, warm setting, natural light"
+    ],
+    "updated": 1797609500.6305866
+  },
+  "audio": {
+    "voice": null,
+    "natural": [
+      2.12,
+      1.8,
+      1.8,
+      1.8,
+      2.12
+    ],
+    "durs": [
+      1.111,
+      1.111,
+      1.667,
+      1.667,
+      1.244
+    ],
+    "starts": [
+      0,
+      1.111,
+      2.222,
+      3.889,
+      5.556
+    ],
+    "total": 10.0,
+    "bpm": 108,
+    "music": "/media/automatic-mile-zero/edit/music-10eda3e0e6b6.wav",
+    "voices": {
+      "ava": "Ava \u00b7 warm, natural & expressive",
+      "andrew": "Andrew \u00b7 calm, thoughtful storyteller",
+      "jenny": "Jenny \u00b7 gentle, friendly & clear",
+      "neerja": "Neerja \u00b7 Indian English, expressive",
+      "prabhat": "Prabhat \u00b7 Indian English, grounded",
+      "swara": "Swara \u00b7 Hindi, warm & expressive",
+      "madhur": "Madhur \u00b7 Hindi, deep & calm",
+      "ryan": "Ryan \u00b7 British, understated"
+    }
+  }
+}

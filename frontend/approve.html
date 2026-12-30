@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Review your campaign · BrandMythus</title>
+<meta name="theme-color" content="#0d0c0a">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="assets/brand/favicon.svg?v=5" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/brand/app-icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=Space+Grotesk:wght@500;700&family=Syne:wght@700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/type.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/app.css">
+<style>
+  /* the renderer's own fonts, so the client sees exactly what was designed */
+  @font-face { font-family: "Archivo Black"; src: url("/fonts/ArchivoBlack-Regular.ttf"); font-display: swap; }
+  @font-face { font-family: "Poppins"; src: url("/fonts/Poppins-Regular.ttf"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "Poppins"; src: url("/fonts/Poppins-SemiBold.ttf"); font-weight: 500 600; font-display: swap; }
+  @font-face { font-family: "Poppins"; src: url("/fonts/Poppins-Bold.ttf"); font-weight: 700 900; font-display: swap; }
+  @font-face { font-family: "Instrument Serif"; src: url("/fonts/InstrumentSerif-Regular.ttf"); font-display: swap; }
+  @font-face { font-family: "Instrument Serif"; src: url("/fonts/InstrumentSerif-Italic.ttf"); font-style: italic; font-display: swap; }
+  @font-face { font-family: "Bricolage Grotesque"; src: url("/fonts/BricolageGrotesque.ttf"); font-weight: 200 800; font-display: swap; }
+  @font-face { font-family: "Noto Sans Devanagari"; src: url("/fonts/NotoSansDevanagari.ttf"); font-display: swap; }
+  @font-face { font-family: "Noto Sans Tamil"; src: url("/fonts/NotoSansTamil.ttf"); font-display: swap; }
+  @font-face { font-family: "Noto Sans Bengali"; src: url("/fonts/NotoSansBengali.ttf"); font-display: swap; }
+</style>
+<link rel="stylesheet" href="css/nav.css">
+<link rel="stylesheet" href="css/unify.css">
+</head>
+<body data-site="bare">
+<div class="grain" aria-hidden="true"></div>
+<main class="rv-main">
+  <div class="rv-top"><span class="logo"><svg class="bm" viewBox="-12 -88 678.3 108" role="img" aria-label="brandmythus"><use class="bm-m" href="assets/brand/sprite.svg?v=5#mark"/><use class="bm-w" href="assets/brand/sprite.svg?v=5#word"/></svg></span><span class="pill wait" id="status">Loading</span></div>
+  <section class="rv-head" id="head"><h1>Loading your <em>campaign…</em></h1></section>
+  <div class="rv-body" id="body" hidden>
+    <div>
+      <p class="rv-sec" id="setName">Carousel · swipe</p>
+      <div class="slides" id="slides"></div>
+      <div class="rv-reel" id="reelBox" hidden><p class="rv-sec" style="margin-top:28px">Reel</p><video id="reel" controls playsinline preload="metadata"></video></div>
+    </div>
+    <aside class="rv-side">
+      <div class="ap-card verdict" id="verdict">
+        <h2>Your <em>call</em></h2>
+        <p class="sub" style="margin:0">Happy with it? Approve. Want something changed? Say what - in your own words.</p>
+        <input class="in" id="who" placeholder="Your name" aria-label="Your name" maxlength="80" autocomplete="name">
+        <textarea id="note" aria-label="What should change" maxlength="1000" placeholder="What should change? e.g. “Slide 3 feels too salesy. Can the reel end on our new pack?”"></textarea>
+        <div class="two"><button class="btn" id="changes">Ask for changes</button><button class="btn main" id="ok">Approve</button></div>
+        <p class="err" id="err"></p>
+      </div>
+      <div class="ap-card" id="history" hidden><h2>Notes <em>so far</em></h2><div class="comments" id="comments"></div></div>
+    </aside>
+  </div>
+</main>
+<script src="js/app.js"></script>
+<script src="js/render.js"></script>
+<script src="js/worlds.js"></script>
+<script src="js/approve.js"></script>
+</body>
+</html>

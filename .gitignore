@@ -1,0 +1,42 @@
+# Environments & secrets
+.venv/
+**/.venv/
+**/venv/
+.env
+**/.env
+
+# Python / tool caches & logs
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+tools/**/*.log
+
+# Downloaded large binaries & local ML caches
+wan/cache/
+tools/obscura/*.exe
+tools/obscura/*.dll
+tools/omnivoice/voices/*.pt
+
+# Runtime databases, generated runs & user media
+backend/data/*.db
+backend/data/runs/
+backend/data/library/
+backend/data/uploads/
+backend/data/objects/
+backend/data/reel_frames/
+backend/data/scheduled/
+backend/data/usage.jsonl
+backend/data/last_ai_raw.txt
+backend/data/*.wav
+backend/data/*.mp3
+data/
+
+# Scratch / promo build intermediates & temporary test renders
+promo/build/
+promo/shots/
+promo/v916/
+promo/*.mp4
+test_pipe.mp4
+test_vo.mp3

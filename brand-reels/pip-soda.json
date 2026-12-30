@@ -1,0 +1,220 @@
+{
+  "doc": {
+    "brand": {
+      "name": "Pip Soda",
+      "handle": ""
+    },
+    "look": {
+      "theme": "bold",
+      "fonts": "loud",
+      "palette": [
+        "#ffb7c6",
+        "#561427",
+        "#ffefde"
+      ]
+    },
+    "library": [
+      {
+        "id": "v11",
+        "url": "/media/stock-proof-pip-soda/shot0.mp4",
+        "video": true,
+        "credit": "Canned soda is uncovered / Mixkit"
+      },
+      {
+        "id": "v21",
+        "url": "/media/stock-proof-pip-soda/shot1.mp4",
+        "video": true,
+        "credit": "Pair of ice cubes falling into water / Mixkit"
+      },
+      {
+        "id": "v22",
+        "url": "/media/stock-proof-pip-soda/shot2.mp4",
+        "video": true,
+        "credit": "Close up view of a bubbling red liquid / Mixkit"
+      },
+      {
+        "id": "v23",
+        "url": "/media/stock-proof-pip-soda/shot3.mp4",
+        "video": true,
+        "credit": "Filling a glass full of ice with soda / Mixkit"
+      },
+      {
+        "id": "v14",
+        "url": "/media/stock-proof-pip-soda/shot4.mp4",
+        "video": true,
+        "credit": "Served glass of soda on a red background / Mixkit"
+      }
+    ],
+    "reel": {
+      "scenes": [
+        {
+          "visual": {
+            "asset": "v11",
+            "type": "video"
+          },
+          "role": "hook",
+          "text": "Pop.",
+          "vo": "",
+          "action": "can",
+          "camera": "wide",
+          "dur": 2.07,
+          "focus": {
+            "x": 0.5,
+            "y": 0.71
+          },
+          "transition": "cut",
+          "anim": "slide"
+        },
+        {
+          "visual": {
+            "asset": "v21",
+            "type": "video"
+          },
+          "role": "conflict",
+          "text": "Drop.",
+          "vo": "",
+          "action": "splash",
+          "camera": "wide",
+          "dur": 1.55,
+          "focus": {
+            "x": 0.5,
+            "y": 0.4
+          },
+          "transition": "cut",
+          "anim": "slide"
+        },
+        {
+          "visual": {
+            "asset": "v22",
+            "type": "video"
+          },
+          "role": "escalation",
+          "text": "Fizz.",
+          "vo": "",
+          "action": "bubbles",
+          "camera": "wide",
+          "dur": 1.55,
+          "focus": {
+            "x": 0.5,
+            "y": 0.4
+          },
+          "transition": "wipe",
+          "anim": "slide"
+        },
+        {
+          "visual": {
+            "asset": "v23",
+            "type": "video"
+          },
+          "role": "payoff",
+          "text": "",
+          "vo": "",
+          "action": "pour",
+          "camera": "wide",
+          "dur": 1.55,
+          "focus": {
+            "x": 0.5,
+            "y": 0.4
+          },
+          "transition": "cut",
+          "anim": "slide"
+        },
+        {
+          "visual": {
+            "asset": "v14",
+            "type": "video"
+          },
+          "role": "twist_hero",
+          "text": "Sour cherry.",
+          "vo": "",
+          "action": "drink",
+          "camera": "wide",
+          "dur": 3.1,
+          "focus": {
+            "x": 0.5,
+            "y": 0.71
+          },
+          "transition": "zoom",
+          "anim": "slide"
+        }
+      ],
+      "aspect": "9:16",
+      "end": {
+        "line": "Cherry on top!",
+        "cta": "Pip Soda   /   Sour cherry"
+      },
+      "bars": false,
+      "style": "product",
+      "grade": "clean",
+      "pace": "cinematic",
+      "mood": "playful",
+      "cameraMove": "glide",
+      "typography": "brand",
+      "target": 0,
+      "voice": "none",
+      "captions": false,
+      "letterbox": false,
+      "direction": "Playful sour cherry soda spot. Let the red can snap open, drop ice into water, match cut to red bubbles, then pour over ice. Use rounded bold lettering, pink and burgundy, with playful percussion.",
+      "focus": "auto"
+    }
+  },
+  "audio": {
+    "voice": null,
+    "natural": [
+      1.8,
+      1.8,
+      1.8,
+      1.8,
+      1.8
+    ],
+    "durs": [
+      2.07,
+      1.55,
+      1.55,
+      1.55,
+      3.1
+    ],
+    "starts": [
+      0,
+      2.07,
+      3.62,
+      5.17,
+      6.72
+    ],
+    "total": 12.42,
+    "bpm": 116,
+    "music": "/media/stock-proof-pip-soda/edit/music-e515df68e385.wav",
+    "voices": {
+      "ava": "Ava \u00b7 warm, natural & expressive",
+      "andrew": "Andrew \u00b7 calm, thoughtful storyteller",
+      "jenny": "Jenny \u00b7 gentle, friendly & clear",
+      "neerja": "Neerja \u00b7 Indian English, expressive",
+      "prabhat": "Prabhat \u00b7 Indian English, grounded",
+      "swara": "Swara \u00b7 Hindi, warm & expressive",
+      "madhur": "Madhur \u00b7 Hindi, deep & calm",
+      "ryan": "Ryan \u00b7 British, understated"
+    }
+  },
+  "sources": [
+    [
+      "Canned soda is uncovered",
+      "https://mixkit.co/free-stock-video/canned-soda-is-uncovered-5091/"
+    ],
+    [
+      "Pair of ice cubes falling into water",
+      "https://mixkit.co/free-stock-video/pair-of-ice-cubes-falling-into-water-44763/"
+    ],
+    [
+      "Close up view of a bubbling red liquid",
+      "https://mixkit.co/free-stock-video/close-up-view-of-a-bubbling-red-liquid-3851/"
+    ],
+    [
+      "Filling a glass full of ice with soda",
+      "https://mixkit.co/free-stock-video/filling-a-glass-full-of-ice-with-soda-5098/"
+    ],
+    [
+      "Served glass of soda on a red background",
+      "https://mixkit.co/free-stock-video/served-glass-of-soda-on-a-red-background-5095/"
+    ]
+  ]
+}

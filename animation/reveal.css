@@ -1,0 +1,157 @@
+/* ==========================================================================
+   brandMythus — Post-Login Cinema Logo Reveal Stage
+   ========================================================================== */
+
+.bm-reveal-stage {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background-color: #050505;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  animation: bmCinemaEnter 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.8s ease;
+}
+
+.bm-reveal-stage.is-exiting {
+  opacity: 0;
+  transform: scale(1.03);
+  filter: blur(14px);
+  pointer-events: none;
+}
+
+.bm-reveal-canvas {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.bm-reveal-grain {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='bmNoise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23bmNoise)'/%3E%3C/svg%3E");
+}
+
+.bm-reveal-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: radial-gradient(
+    circle at 50% 50%,
+    transparent 35%,
+    rgba(0, 0, 0, 0.72) 100%
+  );
+}
+
+.bm-center-lockup {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+
+.bm-emblem-rig {
+  position: relative;
+  width: clamp(148px, 23vw, 224px);
+  height: clamp(170px, 26vw, 257px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  will-change: transform;
+  transform-style: preserve-3d;
+}
+
+.bm-logo-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+  filter: drop-shadow(0 20px 55px rgba(255, 250, 240, 0.08));
+}
+
+/* Negative-space light slit aligned to the emblem channel (between pillar & bowls) */
+.bm-aperture-slit {
+  position: absolute;
+  top: 50%;
+  left: 32.15%;
+  width: 2px;
+  height: 88%;
+  border-radius: 999px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 252, 246, 0.95) 22%,
+    #ffffff 50%,
+    rgba(255, 252, 246, 0.95) 78%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  box-shadow: 0 0 28px 2px rgba(255, 248, 236, 0.32);
+  transform-origin: center;
+  pointer-events: none;
+}
+
+.bm-wordmark-divider {
+  width: 120px;
+  height: 1px;
+  margin-top: -4px;
+  margin-bottom: 22px;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 250, 242, 0.48) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform-origin: center;
+}
+
+.bm-wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  font-family: var(--font-sans, 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif);
+  font-size: clamp(1.15rem, 2.2vw, 1.55rem);
+  line-height: 1.2;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.bm-char-mask {
+  display: inline-block;
+  overflow: hidden;
+  padding: 2px 0;
+}
+
+.bm-char {
+  display: inline-block;
+  will-change: transform, opacity, filter;
+}
+
+.bm-char--brand {
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.66);
+}
+
+.bm-char--mythus {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+@keyframes bmCinemaEnter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

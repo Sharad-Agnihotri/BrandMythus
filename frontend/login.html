@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Log in · BrandMythus</title>
+<meta name="theme-color" content="#0d0c0a">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/brand/favicon.svg?v=5" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/brand/app-icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/nav.css">
+<link rel="stylesheet" href="css/unify.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<main class="auth">
+  <div class="ap-card">
+    <a class="logo" href="index.html"><svg class="bm" viewBox="-12 -88 678.3 108" role="img" aria-label="brandmythus"><use class="bm-m" href="assets/brand/sprite.svg?v=5#mark"/><use class="bm-w" href="assets/brand/sprite.svg?v=5#word"/></svg></a>
+    <h1 id="h">Welcome <em>back.</em></h1>
+    <p class="sub" id="sub">Log in to your studio.</p>
+    <form class="form" id="f" autocomplete="on">
+      <label class="lbl" id="nameRow" hidden>Your name<input class="in" id="name" maxlength="80" autocomplete="name"></label>
+      <label class="lbl" id="emailRow">Email<input class="in" id="email" type="email" required maxlength="120" autocomplete="username"></label>
+      <label class="lbl" id="pwRow">Password<input class="in" id="pw" type="password" required minlength="1" maxlength="200" autocomplete="current-password"></label>
+      <label class="lbl" id="codeRow" hidden>Setup code<input class="in" id="code" maxlength="200" autocomplete="off" placeholder="From whoever set up this site"></label>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn main" id="go">Log in</button>
+      <button type="button" class="linkish" id="forgot">Forgot your password?</button>
+    </form>
+    <div id="sent" hidden><p class="note" id="sentT"></p><p style="margin-top:16px"><button type="button" class="linkish" id="backIn">Back to log in</button></p></div>
+  </div>
+</main>
+<script src="js/app.js"></script>
+<script>
+(() => {
+  const { $, api } = NA;
+  const next = new URLSearchParams(location.search).get("next");
+  const safeNext = next && next.startsWith("/") && !next.startsWith("//") ? next : null;
+  const reset = new URLSearchParams(location.search).get("reset");
+  let mode = reset ? "reset" : "login";
+  function newPassword() { $("#pw").minLength = 8; $("#pw").autocomplete = "new-password"; $("#pw").placeholder = "At least 8 characters"; }
+  function show() {
+    $("#emailRow").hidden = mode === "reset"; $("#email").required = mode !== "reset";
+    $("#pwRow").hidden = mode === "forgot"; $("#pw").required = mode !== "forgot";
+    $("#forgot").hidden = mode !== "login";
+    $("#f").hidden = false; $("#sent").hidden = true; $("#err").textContent = "";
+    const T = { login: ["Welcome <em>back.</em>", "Log in to your studio.", "Log in"], forgot: ["Forgot your <em>password?</em>", "Tell us your email. The owner of this studio sees your request and sends you a new-password link.", "Ask for a link"],
+      reset: ["Choose a new <em>password.</em>", "At least 8 characters. Your other logins end when you save it.", "Save and log in"],
+      setup: ["Make your <em>owner</em> account.", "You add your team and clients. Once this account exists, every page needs a login, so nobody else can open your studio.", "Create account"] }[mode];
+    $("#h").innerHTML = T[0]; $("#sub").textContent = T[1]; $("#go").textContent = T[2]; $("#go").disabled = false;
+  }
+  show();
+  if (mode === "reset") newPassword();
+  else api("/api/auth/me").then((r) => {
+    if (r.user) { location.replace(safeNext || (r.user.role === "client" ? "/portal.html" : "/hq.html")); return; }
+    if (r.setup_needed) { mode = "setup"; show(); newPassword(); $("#nameRow").hidden = false; $("#codeRow").hidden = !r.setup_code; $("#code").required = !!r.setup_code; }
+  }).catch(() => {});
+  $("#forgot").onclick = () => { mode = "forgot"; show(); $("#email").focus(); };
+  $("#backIn").onclick = () => { mode = "login"; show(); };
+  $("#f").onsubmit = async (e) => {
+    e.preventDefault();
+    $("#err").textContent = ""; $("#go").disabled = true;
+    try {
+      if (mode === "forgot") {
+        await api("/api/auth/forgot", { method: "POST", body: { email: $("#email").value } });
+        $("#f").hidden = true; $("#sent").hidden = false;
+        $("#sentT").innerHTML = "If that email has an account, the owner can now send you a link. Ask them to open the <b>Team</b> page.<br><br>Are you the owner? On the computer that runs BrandMythus, the setup guide shows how to make your own link.";
+        return;
+      }
+      const r = mode === "reset" ? await api("/api/auth/reset", { method: "POST", body: { token: reset, password: $("#pw").value } })
+        : await api(mode === "setup" ? "/api/auth/setup" : "/api/auth/login", { method: "POST", body: { email: $("#email").value, password: $("#pw").value, name: $("#name").value, code: $("#code").value } });
+      location.replace(safeNext || r.home || "/team.html");
+    } catch (err) { $("#err").textContent = err.message; $("#go").disabled = false; }
+  };
+})();
+</script>
+</body>
+</html>

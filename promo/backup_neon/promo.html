@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nukkad Film</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&family=Noto+Sans+Devanagari:wght@500&family=Noto+Sans+Tamil:wght@500&family=Noto+Sans+Bengali:wght@500&family=Noto+Sans+Telugu:wght@500&family=Noto+Sans+Kannada:wght@500&family=Noto+Sans+Malayalam:wght@500&family=Noto+Sans+Gujarati:wght@500&family=Noto+Sans+Gurmukhi:wght@500&display=block" rel="stylesheet">
+<style>
+:root { --bg: #060608; --fg: #f3f3f6; --dim: rgba(243, 243, 246, .56); --mute: rgba(243, 243, 246, .34); --vi: #8b5cf6; --cy: #22d3ee; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--bg); color: var(--fg); font-family: Inter, sans-serif; -webkit-font-smoothing: antialiased; }
+#film { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: var(--bg); }
+.sc { position: absolute; inset: 0; overflow: hidden; opacity: 0; will-change: opacity, transform, filter; }
+.abs { position: absolute; }
+.center { position: absolute; left: 0; right: 0; text-align: center; }
+
+/* light */
+#aur { position: absolute; inset: -20%; }
+#aur i { position: absolute; border-radius: 50%; filter: blur(120px); }
+#grain { position: absolute; inset: -50%; opacity: .07; pointer-events: none; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+#vig { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, transparent 45%, rgba(0, 0, 0, .65) 100%); pointer-events: none; }
+#black { position: absolute; inset: 0; background: #000; opacity: 0; pointer-events: none; }
+
+/* type */
+.h1 { font: 600 96px/1.02 "Inter Tight", sans-serif; letter-spacing: -.04em; }
+.h2 { font: 600 64px/1.05 "Inter Tight", sans-serif; letter-spacing: -.035em; }
+.h3 { font: 600 34px/1.15 "Inter Tight", sans-serif; letter-spacing: -.02em; }
+em, .em { font-family: "Instrument Serif", serif; font-style: italic; font-weight: 400; letter-spacing: -.01em; }
+.grad { background: linear-gradient(92deg, #d8ccff 0%, #a78bfa 40%, #67e8f9 100%); -webkit-background-clip: text; background-clip: text; color: transparent; padding-right: .06em; }
+.w { display: inline-block; white-space: pre; will-change: opacity, filter, transform; }
+.kick { font: 500 17px/1 Inter; letter-spacing: .22em; text-transform: uppercase; color: var(--dim); display: inline-flex; align-items: center; gap: 12px; }
+.kick::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: linear-gradient(135deg, var(--vi), var(--cy)); box-shadow: 0 0 14px rgba(139, 92, 246, .8); }
+.mono { font-family: "JetBrains Mono", monospace; }
+
+/* glass */
+.glass { background: linear-gradient(180deg, rgba(255, 255, 255, .075), rgba(255, 255, 255, .025)); border: 1px solid rgba(255, 255, 255, .11);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .14), 0 50px 100px -30px rgba(0, 0, 0, .85); backdrop-filter: blur(26px) saturate(160%); border-radius: 28px; }
+.chip { display: inline-flex; align-items: center; gap: 12px; padding: 16px 24px; border-radius: 999px; font: 500 24px Inter; color: var(--fg); }
+.chip b { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-size: 15px; background: linear-gradient(135deg, var(--vi), var(--cy)); color: #fff; }
+.lbl { font: 500 15px Inter; color: var(--mute); letter-spacing: .04em; margin-bottom: 8px; }
+.field { padding: 18px 22px; border-radius: 16px; background: rgba(255, 255, 255, .045); border: 1px solid rgba(255, 255, 255, .08); font: 500 25px Inter; min-height: 66px; }
+.caret { display: inline-block; width: 2px; height: 28px; background: var(--cy); vertical-align: -5px; margin-left: 2px; }
+.row { display: flex; align-items: center; gap: 16px; font: 500 24px Inter; color: var(--dim); }
+.tick { width: 30px; height: 30px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, .2); display: grid; place-items: center; font-size: 15px; flex: none; position: relative; }
+.tick.on { border-color: transparent; background: linear-gradient(135deg, var(--vi), var(--cy)); color: #fff; }
+.tick .spin { position: absolute; inset: -2px; border-radius: 50%; border: 2px solid transparent; border-top-color: var(--cy); }
+
+/* frames */
+.phone { position: absolute; width: 400px; height: 820px; border-radius: 62px; padding: 14px; background: linear-gradient(160deg, #2a2a33, #0e0e12); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .08), 0 80px 140px -30px rgba(0, 0, 0, .95), 0 0 120px -30px rgba(139, 92, 246, .45); }
+.phone canvas { width: 100%; height: 100%; border-radius: 50px; display: block; background: #000; }
+.phone::after { content: ""; position: absolute; top: 28px; left: 50%; width: 110px; height: 32px; margin-left: -55px; border-radius: 20px; background: #000; }
+.slide { position: absolute; border-radius: 18px; overflow: hidden; box-shadow: 0 50px 90px -25px rgba(0, 0, 0, .9), 0 0 0 1px rgba(255, 255, 255, .06); }
+.slide img { width: 100%; display: block; }
+.browser { position: absolute; border-radius: 22px; overflow: hidden; background: #0c0c11; box-shadow: 0 80px 160px -40px rgba(0, 0, 0, .95), 0 0 0 1px rgba(255, 255, 255, .1), 0 0 160px -40px rgba(139, 92, 246, .4); }
+.browser .bar { height: 44px; display: flex; align-items: center; gap: 9px; padding: 0 18px; background: #121218; border-bottom: 1px solid rgba(255, 255, 255, .06); }
+.browser .bar i { width: 12px; height: 12px; border-radius: 50%; background: rgba(255, 255, 255, .14); }
+.browser .bar span { margin-left: 18px; font: 500 14px Inter; color: var(--mute); padding: 6px 16px; border-radius: 8px; background: rgba(255, 255, 255, .05); }
+.browser img { display: block; width: 100%; }
+
+.card-t { font: 500 15px Inter; letter-spacing: .14em; text-transform: uppercase; color: var(--mute); margin-bottom: 18px; display: flex; align-items: center; gap: 10px; }
+.card-t::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--cy); }
+.tag { display: inline-block; padding: 8px 14px; border-radius: 999px; background: rgba(139, 92, 246, .16); border: 1px solid rgba(167, 139, 250, .3); font: 500 18px Inter; color: #ddd6fe; margin: 0 8px 8px 0; }
+.bar-row { margin-bottom: 26px; }
+.bar-row .top { display: flex; justify-content: space-between; font: 500 24px Inter; margin-bottom: 12px; }
+.bar-row .track { height: 12px; border-radius: 12px; background: rgba(255, 255, 255, .06); overflow: hidden; }
+.bar-row .fill { height: 100%; border-radius: 12px; background: linear-gradient(90deg, var(--vi), var(--cy)); width: 0; }
+.bar-row.neg .fill { background: linear-gradient(90deg, #5b5b6b, #8a8a9a); }
+.lang { position: absolute; font-weight: 500; color: var(--fg); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="film">
+  <div id="aur"><i id="a1"></i><i id="a2"></i><i id="a3"></i></div>
+
+  <!-- 1 OPEN -->
+  <section class="sc" id="s-open">
+    <div class="center h1" id="o1" style="top:400px;padding:0 220px"></div>
+    <div class="center h1" id="o2" style="top:340px"></div>
+    <div class="abs chip glass" id="oc1" style="left:400px;top:580px"><b>✕</b>Weeks of work</div>
+    <div class="abs chip glass" id="oc2" style="left:830px;top:630px"><b>✕</b>Big budgets</div>
+    <div class="abs chip glass" id="oc3" style="left:1210px;top:580px"><b>✕</b>Endless meetings</div>
+  </section>
+
+  <!-- 2 LOGO -->
+  <section class="sc" id="s-logo">
+    <div class="center" style="top:335px"><div id="wm" style="font:400 260px/1 'Instrument Serif';letter-spacing:-.02em"></div></div>
+    <div class="center" style="top:690px"><div class="kick" id="lk" style="font-size:22px">India's first AI creative agency</div></div>
+  </section>
+
+  <!-- 3 BRIEF -->
+  <section class="sc" id="s-brief">
+    <div class="abs" style="left:150px;top:150px;width:640px">
+      <div class="kick" id="bk">The brief</div>
+      <div class="h1" id="bh" style="margin-top:34px;font-size:88px"></div>
+      <div id="bs" style="margin-top:60px;display:flex;flex-direction:column;gap:22px"></div>
+    </div>
+    <div class="abs glass" id="bcard" style="left:900px;top:130px;width:820px;padding:44px">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:26px 24px" id="bfields"></div>
+    </div>
+    <div class="abs glass" id="bins" style="left:1060px;top:700px;width:760px;padding:36px 40px;border-color:rgba(167,139,250,.35)">
+      <div class="card-t">The truth we found</div>
+      <div style="font:400 50px/1.12 'Instrument Serif'">“Athletes brag on stats. <span class="grad em">Shaky numbers kill the hype.”</span></div>
+    </div>
+  </section>
+
+  <!-- 4 IDEA -->
+  <section class="sc" id="s-idea">
+    <div class="center" style="top:96px"><div class="kick" id="ik">Three teams pitch · one idea wins</div></div>
+    <div id="routes"></div>
+    <div class="abs glass chip" id="pick" style="left:50%;top:850px;transform:translateX(-50%)"><b>★</b>Creative director's pick</div>
+  </section>
+
+  <!-- 5 MAKE -->
+  <section class="sc" id="s-make">
+    <div class="abs" style="left:150px;top:300px;width:560px">
+      <div class="kick" id="mk">Production</div>
+      <div class="h1" id="mh" style="margin-top:34px;font-size:92px"></div>
+    </div>
+    <div id="fan"></div>
+    <div class="phone" id="ph" style="left:880px;top:130px"><canvas id="reelCv" width="540" height="1110"></canvas></div>
+    <div class="abs chip glass" id="m1" style="left:520px;top:780px"><b>▶</b>20-second ad · voice · music · captions</div>
+    <div class="abs chip glass" id="m2" style="left:1380px;top:130px"><b>◼</b>Designed posts</div>
+    <div class="abs chip glass" id="m3" style="left:1400px;top:900px"><b>✓</b>Ready to launch</div>
+  </section>
+
+  <!-- 6 HQ -->
+  <section class="sc" id="s-hq">
+    <div class="center" style="top:120px"><div class="kick" id="hk">Brand HQ</div></div>
+    <div class="center h1" id="hh" style="top:170px"></div>
+    <div class="abs glass" id="dash" style="left:160px;top:330px;width:1600px;height:580px;padding:0;display:flex;overflow:hidden">
+      <div style="width:260px;border-right:1px solid rgba(255,255,255,.07);padding:34px 26px">
+        <div style="font:400 34px 'Instrument Serif'">nukkad<span class="grad">.</span></div>
+        <div class="lbl" style="margin-top:40px;letter-spacing:.14em;text-transform:uppercase;font-size:12px">Your brands</div>
+        <div style="padding:14px 16px;border-radius:14px;background:rgba(139,92,246,.16);border:1px solid rgba(167,139,250,.28);font:600 20px Inter">huiot<div style="font:400 13px Inter;color:var(--mute);margin-top:4px">Smartwatch · awareness</div></div>
+      </div>
+      <div style="flex:1;padding:40px 46px">
+        <div style="font:600 54px 'Inter Tight';letter-spacing:-.03em">huiot</div>
+        <div style="font:400 21px/1.45 Inter;color:var(--dim);max-width:1080px;margin-top:10px">For urban Indian sports enthusiasts who distrust generic fitness data, Huiot is the smartwatch that delivers clinical-grade accuracy without the clinical price tag.</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;margin-top:38px">
+          <div class="glass" id="hc1" style="padding:28px;border-radius:22px;height:330px"><div class="card-t">Brand brain</div>
+            <div style="font:500 19px/1.5 Inter;color:var(--dim);margin-bottom:18px">What the audience feels</div>
+            <span class="tag">Validation</span><span class="tag">Precision</span><span class="tag">Candid confidence</span>
+            <div style="font:500 19px/1.5 Inter;color:var(--dim);margin:16px 0 8px">Competitors</div><span class="tag">Noise</span><span class="tag">boAt</span><span class="tag">Garmin</span></div>
+          <div class="glass" id="hc2" style="padding:28px;border-radius:22px;height:330px"><div class="card-t">Audience culture</div>
+            <div style="font:400 30px/1.2 'Instrument Serif'">“The gym rat who treats fitness as a lifestyle, not a chore.”</div>
+            <div style="margin-top:22px;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.05);font:500 19px/1.4 Inter">“This tracking is so accurate, it's scary. 🔥”</div>
+            <div style="font:500 15px Inter;color:var(--mute);margin-top:12px">How they actually talk</div></div>
+          <div class="glass" id="hc3" style="padding:28px;border-radius:22px;height:330px"><div class="card-t">Market watch</div>
+            <div class="row" style="font-size:20px;margin-bottom:18px;color:var(--fg)"><span class="mono" style="color:var(--cy);font-size:16px">8 DAYS</span>End-of-season sales</div>
+            <div class="row" style="font-size:20px;margin-bottom:18px;color:var(--fg)"><span class="mono" style="color:var(--cy);font-size:16px">12 DAYS</span>Wedding season peak</div>
+            <div class="row" style="font-size:20px;margin-bottom:18px;color:var(--fg)"><span class="mono" style="color:var(--cy);font-size:16px">GAP</span>Noise: accuracy doubted</div>
+            <div class="row" style="font-size:20px;color:var(--fg)"><span class="mono" style="color:var(--cy);font-size:16px">MEME</span>Gym bro vs real life</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 POST -->
+  <section class="sc" id="s-post">
+    <div class="abs glass" id="cmd" style="left:150px;top:110px;width:1620px;height:104px;border-radius:999px;display:flex;align-items:center;padding:0 16px 0 40px">
+      <span class="mono" style="color:var(--cy);font-size:30px;margin-right:22px">›</span>
+      <span id="cmdT" style="font:600 36px 'Inter Tight';letter-spacing:.02em;flex:1"></span>
+      <span id="cmdB" style="font:600 24px Inter;padding:20px 38px;border-radius:999px;background:linear-gradient(135deg,var(--vi),#4f8df5);color:#fff">POST</span>
+    </div>
+    <div class="abs" id="steps" style="left:170px;top:280px;width:860px;display:flex;flex-direction:column;gap:22px"></div>
+    <div class="abs glass" id="opp" style="left:1080px;top:280px;width:690px;padding:38px">
+      <div class="card-t">Today's best opportunity</div>
+      <div style="font:600 40px/1.12 'Inter Tight';letter-spacing:-.02em">The “vanity metrics” <span class="em grad">roast</span></div>
+      <div style="font:400 21px/1.5 Inter;color:var(--dim);margin-top:18px">End-of-season sales are 8 days away. People buy new gym gear but never question their tracker.</div>
+      <div style="margin-top:22px"><span class="tag">Candid confidence</span><span class="tag">Comedy skit</span><span class="tag">Gym-bro meme</span></div>
+    </div>
+    <div class="abs glass" id="qa" style="left:1080px;top:720px;width:330px;height:250px;padding:30px;text-align:center">
+      <div class="card-t" style="justify-content:center">Quality check</div>
+      <div style="font:600 92px/1 'Inter Tight';letter-spacing:-.04em"><span id="qaN">0</span><span style="font-size:34px;color:var(--mute)">/100</span></div>
+      <div style="font:500 18px Inter;color:var(--dim);margin-top:12px">Brand fit · culture · safety</div>
+    </div>
+    <div class="abs glass" id="ready" style="left:1440px;top:720px;width:330px;height:250px;padding:30px">
+      <div class="card-t">Ready to publish</div>
+      <div style="font:400 44px/1.1 'Instrument Serif'">Thursday,<br>6:00 PM</div>
+      <div style="font:500 18px Inter;color:var(--dim);margin-top:14px">Reel + 4 posts + caption</div>
+    </div>
+  </section>
+
+  <!-- 8 LEARN -->
+  <section class="sc" id="s-learn">
+    <div class="abs" style="left:150px;top:330px;width:660px">
+      <div class="kick" id="lnk">Always learning</div>
+      <div class="h1" id="lnh" style="margin-top:34px"></div>
+    </div>
+    <div class="abs glass" id="lcard" style="left:930px;top:200px;width:840px;padding:48px 52px">
+      <div class="card-t">What's working for huiot</div>
+      <div id="bars" style="margin-top:28px"></div>
+    </div>
+  </section>
+
+  <!-- 9 EDIT -->
+  <section class="sc" id="s-edit">
+    <div class="center" style="top:110px"><div class="kick" id="ek">The Edit Room</div></div>
+    <div class="center h1" id="eh" style="top:160px"></div>
+    <div class="browser" id="br1" style="left:210px;top:330px;width:1500px"><div class="bar"><i></i><i></i><i></i><span>nukkad · Edit Room</span></div><img src="shots/edit_carousel.png"></div>
+    <div class="browser" id="br2" style="left:210px;top:330px;width:1500px"><div class="bar"><i></i><i></i><i></i><span>nukkad · Edit Room · Reel</span></div><img src="shots/edit_reel.png"></div>
+    <div class="abs" id="looks" style="left:760px;top:180px;width:400px;height:500px"></div>
+    <div class="abs chip glass" id="lookName" style="left:50%;top:880px;transform:translateX(-50%)"></div>
+  </section>
+
+  <!-- 10 DOWNLOAD -->
+  <section class="sc" id="s-download">
+    <div class="center" style="top:150px"><div class="kick" id="dk">Download</div></div>
+    <div class="center h1" id="dh" style="top:200px"></div>
+    <div id="tiles"></div>
+  </section>
+
+  <!-- 11 LANG -->
+  <section class="sc" id="s-lang">
+    <div id="langs"></div>
+    <div class="center h2" id="lh" style="top:470px"></div>
+  </section>
+
+  <!-- 12 END -->
+  <section class="sc" id="s-end">
+    <div class="center" style="top:300px"><div id="wm2" style="font:400 230px/1 'Instrument Serif';letter-spacing:-.02em"></div></div>
+    <div class="center h2" id="eh2" style="top:590px;color:var(--dim)"></div>
+    <div class="center" style="top:760px"><span class="chip" id="cta" style="background:#f3f3f6;color:#0a0a0d;font-weight:600;padding:22px 38px">Start your first campaign &nbsp;→</span></div>
+  </section>
+
+  <div id="vig"></div>
+  <div id="grain"></div>
+  <div id="black"></div>
+</div>
+
+<script src="build/timeline.js"></script>
+<script>
+const $ = (s) => document.querySelector(s);
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const P = (t, a, b) => clamp((t - a) / (b - a), 0, 1);
+const E = {
+  out: (x) => 1 - Math.pow(1 - x, 3),
+  expo: (x) => (x >= 1 ? 1 : 1 - Math.pow(2, -10 * x)),
+  io: (x) => (x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2),
+  back: (x) => { const c = 1.5; x -= 1; return 1 + (c + 1) * x * x * x + c * x * x; },
+};
+const lerp = (a, b, k) => a + (b - a) * k;
+const L = (i) => TL.lines[i].start, LD = (i) => TL.lines[i].dur;
+const SC = Object.fromEntries(TL.scenes.map((s) => [s.name, s]));
+
+/* set an element's look: o opacity, x/y px, s scale, r rotate deg, ry/rx 3d deg, b blur px */
+function set(el, o) {
+  if (!el) return;
+  const t = [];
+  if (o.x || o.y) t.push(`translate(${o.x || 0}px,${o.y || 0}px)`);
+  if (o.ry || o.rx) t.push(`perspective(1600px) rotateY(${o.ry || 0}deg) rotateX(${o.rx || 0}deg)`);
+  if (o.s != null && o.s !== 1) t.push(`scale(${o.s})`);
+  if (o.r) t.push(`rotate(${o.r}deg)`);
+  el.style.transform = (o.base ? o.base + " " : "") + t.join(" ");
+  if (o.o != null) el.style.opacity = o.o;
+  el.style.filter = o.b > 0.05 ? `blur(${o.b}px)` : "none";
+}
+/* blur-in reveal: k 0..1 */
+const rev = (el, k, dy = 26, base) => set(el, { o: k, y: (1 - k) * dy, b: (1 - k) * 16, base });
+const revAt = (el, t, at, dur = .8, dy = 26, base) => rev(el, E.expo(P(t, at, at + dur)), dy, base);
+
+/* words: build headline from segments [[text, cls]] -> spans */
+function words(el, segs) {
+  el.innerHTML = "";
+  const out = [];
+  segs.forEach(([txt, cls], si) => {
+    txt.split(/(\s+)/).filter((x) => x.length).forEach((w) => {
+      if (/^\s+$/.test(w)) { el.appendChild(document.createTextNode(" ")); return; }
+      const s = document.createElement("span"); s.className = "w " + (cls || ""); s.textContent = w; el.appendChild(s); out.push(s);
+    });
+    if (si < segs.length - 1) el.appendChild(document.createTextNode(" "));
+  });
+  return out;
+}
+/* reveal words one by one between a and b */
+function wordsAt(ws, t, a, b, dur = .7) { ws.forEach((w, i) => revAt(w, t, a + (b - a) * (i / Math.max(1, ws.length)), dur, 22)); }
+function wordsOut(ws, t, a, dur = .5) { ws.forEach((w, i) => { const k = E.io(P(t, a + i * .015, a + i * .015 + dur)); if (k > 0) set(w, { o: 1 - k, y: -k * 18, b: k * 14 }); }); }
+
+/* ----------------------------------------------------------- build */
+const H = {};
+H.o1 = words($("#o1"), [["Every brand wants to be the one people"], ["talk about.", "em grad"]]);
+H.o2 = words($("#o2"), [["It used to take an"], ["agency.", "em grad"]]);
+H.wm = "nukkad.".split("").map((ch) => { const s = document.createElement("span"); s.className = "w" + (ch === "." ? " grad" : ""); s.textContent = ch; $("#wm").appendChild(s); return s; });
+H.bh = words($("#bh"), [["One brief."], ["Four lines.", "em grad"]]);
+H.mh = words($("#mh"), [["It makes the"], ["real thing.", "em grad"]]);
+H.hh = words($("#hh"), [["It"], ["never", "em grad"], ["stops working."]]);
+H.lnh = words($("#lnh"), [["Learns what"], ["grows", "em grad"], ["you."]]);
+H.eh = words($("#eh"), [["Want control? It's"], ["yours.", "em grad"]]);
+H.dh = words($("#dh"), [["Take it all."], ["One click.", "em grad"]]);
+H.lh = words($("#lh"), [["In the language your audience"], ["actually speaks.", "em grad"]]);
+H.wm2 = "nukkad.".split("").map((ch) => { const s = document.createElement("span"); s.className = "w" + (ch === "." ? " grad" : ""); s.textContent = ch; $("#wm2").appendChild(s); return s; });
+H.eh2 = words($("#eh2"), [["Your creative agency."], ["Always on.", "em grad"]]);
+
+// brief fields + statuses
+const FIELDS = [["Brand", "huiot"], ["What do you sell?", "A smartwatch"], ["Best thing about it", "Tracks health accurately"], ["Who is it for?", "Sports people · Hinglish"]];
+$("#bfields").innerHTML = FIELDS.map(([l], i) => `<div><div class="lbl">${l}</div><div class="field"><span id="bf${i}"></span><span class="caret" id="bc${i}"></span></div></div>`).join("")
+  + `<div style="grid-column:1/3"><div class="lbl">Website</div><div class="field"><span id="bf4"></span><span class="caret" id="bc4"></span></div></div>`;
+FIELDS.push(["Website", "huiot.in"]);
+const STAT = ["Reading your website", "Studying your audience", "Finding the insight"];
+$("#bs").innerHTML = STAT.map((s, i) => `<div class="row" id="st${i}"><span class="tick" id="tk${i}"><i class="spin" id="sp${i}"></i></span>${s}</div>`).join("");
+
+// routes
+const ROUTES = [["Truth Over Guess", "Data ke bina, khel bekar", "Train on facts, not guesswork."], ["Flex to Facts", "Flex nahi, facts dikha", "Your flex, backed by real numbers."], ["Proof in Pace", "Har record, asli proof", "Accurate tracking keeps every personal best legit."]];
+$("#routes").innerHTML = ROUTES.map(([n, l, s], i) => `<div class="abs glass" id="r${i}" style="left:${200 + i * 520}px;top:250px;width:480px;height:540px;padding:44px">
+  <div class="mono" style="color:var(--mute);font-size:16px;letter-spacing:.12em">ROUTE 0${i + 1}</div>
+  <div style="font:400 64px/1.02 'Instrument Serif';margin-top:110px">${n}</div>
+  <div style="font:600 30px/1.2 'Inter Tight';margin-top:22px" class="${i === 2 ? "grad" : ""}">“${l}”</div>
+  <div style="font:400 21px/1.5 Inter;color:var(--dim);margin-top:24px">${s}</div></div>`).join("");
+
+// fan of designed posts
+const FAN = ["th_cover_0", "th_editorial_0", "th_bold_2", "th_tweet_0"];
+$("#fan").innerHTML = FAN.map((f, i) => `<div class="slide" id="fn${i}" style="width:300px;left:900px;top:250px"><img src="shots/${f}.jpg"></div>`).join("");
+
+// steps
+const STEPS = [["Analysing growth data", "Cold start · this post begins the learning loop"], ["Finding the best opportunity", "The “vanity metrics” roast"], ["Choosing the theme", "Candid confidence · comedy skit"],
+  ["Developing the concept", "Trust the Numbers — “Exact numbers, zero bakwas”"], ["Creating the assets", "24-second ad · 4 posts"], ["Validating brand & quality", "90 / 100"],
+  ["Preparing to publish", "Best time: Thursday, 6 PM"], ["Tracking & learning", "Results feed the next POST"]];
+$("#steps").innerHTML = STEPS.map(([a, b], i) => `<div class="row" id="ps${i}" style="align-items:flex-start"><span class="tick" id="pt${i}"><i class="spin" id="pp${i}"></i></span>
+  <div><div style="font:600 26px 'Inter Tight';color:var(--fg)">${a}</div><div style="font:400 19px Inter;color:var(--dim);margin-top:4px" id="pn${i}">${b}</div></div></div>`).join("");
+
+// learning bars (illustrative)
+const BARS = [["Candid confidence", 41], ["Myth-buster format", 27], ["Gym-bro humour", 18], ["Generic motivation", -22]];
+$("#bars").innerHTML = BARS.map(([n, v], i) => `<div class="bar-row ${v < 0 ? "neg" : ""}" id="bb${i}"><div class="top"><span>${n}</span><span class="mono" style="color:${v < 0 ? "var(--mute)" : "var(--cy)"}" id="bv${i}">0%</span></div><div class="track"><div class="fill" id="bf_${i}"></div></div></div>`).join("");
+
+// looks (8 themes)
+const LOOKS = [["bold", "Bold"], ["editorial", "Editorial"], ["noir", "Noir"], ["cover", "Cover"], ["tweet", "Post"], ["chat", "Chat"], ["swiss", "Swiss"], ["mesh", "Glow"]];
+$("#looks").innerHTML = LOOKS.map(([k], i) => `<div class="slide" id="lk${i}" style="inset:0;width:400px"><img src="shots/th_${k}_0.jpg"></div>`).join("");
+
+// download tiles
+const TILES = [["Carousel", "ZIP · 7 slides", "th_editorial_2"], ["Posts", "PNG · any size", "th_noir_0"], ["Reel", "MP4 · 1080×1920", null]];
+$("#tiles").innerHTML = TILES.map(([n, f, img], i) => `<div class="abs glass" id="dt${i}" style="left:${250 + i * 490}px;top:390px;width:440px;height:520px;padding:34px;overflow:hidden">
+  <div style="height:300px;border-radius:18px;overflow:hidden;background:#000;position:relative">${img ? `<img src="shots/${img}.jpg" style="width:100%;margin-top:-40px">` : `<img src="build/reel/f0150.jpg" style="width:100%;margin-top:-180px">`}</div>
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-top:26px"><div><div style="font:600 34px 'Inter Tight'">${n}</div><div style="font:500 19px Inter;color:var(--dim);margin-top:6px">${f}</div></div>
+  <div class="tick" id="dtk${i}" style="width:62px;height:62px;font-size:28px">↓</div></div>
+  <div class="track" style="height:6px;border-radius:6px;background:rgba(255,255,255,.07);margin-top:22px;overflow:hidden"><div id="dp${i}" style="height:100%;width:0;background:linear-gradient(90deg,var(--vi),var(--cy))"></div></div></div>`).join("");
+
+// languages
+const LANGS = [["Hinglish", 'Inter Tight', 96, 250, 200], ["हिन्दी", 'Noto Sans Devanagari', 88, 1300, 170], ["தமிழ்", 'Noto Sans Tamil', 74, 180, 690], ["বাংলা", 'Noto Sans Bengali', 82, 1460, 700],
+  ["తెలుగు", 'Noto Sans Telugu', 70, 780, 120], ["ಕನ್ನಡ", 'Noto Sans Kannada', 66, 560, 860], ["മലയാളം", 'Noto Sans Malayalam', 62, 1050, 880], ["ગુજરાતી", 'Noto Sans Gujarati', 64, 1540, 400],
+  ["मराठी", 'Noto Sans Devanagari', 66, 120, 430], ["ਪੰਜਾਬੀ", 'Noto Sans Gurmukhi', 60, 1000, 300], ["English", 'Instrument Serif', 84, 640, 300]];
+$("#langs").innerHTML = LANGS.map(([w, f, s, x, y], i) => `<div class="lang" id="lg${i}" style="left:${x}px;top:${y}px;font-family:'${f}';font-size:${s}px">${w}</div>`).join("");
+
+// reel frames (preloaded, drawn to canvas)
+const REEL = [];
+for (let i = 1; i <= 315; i++) { const im = new Image(); im.src = `build/reel/f${String(i).padStart(4, "0")}.jpg`; REEL.push(im); }
+const rctx = $("#reelCv").getContext("2d");
+let lastReel = -1;
+function drawReel(lt) {
+  const k = clamp(Math.floor(lt * 30), 0, REEL.length - 1);
+  if (k === lastReel) return; lastReel = k;
+  const im = REEL[k]; if (!im.complete) return;
+  const s = 1110 / 960; rctx.drawImage(im, (540 - 540 * s) / 2, 0, 540 * s, 1110);
+}
+
+/* ----------------------------------------------------------- scene visibility (crossfades) */
+function vis(name, t) {
+  const s = SC[name], fin = .6, fout = .55;
+  const kin = s.start <= 0 ? 1 : E.out(P(t, s.start, s.start + fin));
+  const kout = E.io(P(t, s.end, s.end + fout));
+  const el = $("#s-" + name);
+  const on = t >= s.start - .01 && t <= s.end + fout;
+  el.style.display = on ? "block" : "none";
+  if (!on) return null;
+  set(el, { o: kin * (1 - kout), s: lerp(1, 1.04, kout) * lerp(.985, 1, kin), b: kout * 12 });
+  return t - s.start;
+}
+
+/* ----------------------------------------------------------- scenes */
+const S = {};
+S.open = (t, lt) => {
+  wordsAt(H.o1, t, L(0) - .1, L(0) + LD(0) * .78);
+  wordsOut(H.o1, t, L(1) - .35);
+  wordsAt(H.o2, t, L(1) + .1, L(1) + 1.5);
+  ["#oc1", "#oc2", "#oc3"].forEach((id, i) => {
+    const at = L(1) + [1.9, 3.0, 3.9][i];
+    const k = E.back(P(t, at, at + .7));
+    set($(id), { o: clamp(k, 0, 1), y: (1 - k) * 40 + Math.sin((t + i) * 1.3) * 5, s: lerp(.85, 1, clamp(k, 0, 1)), b: (1 - clamp(k, 0, 1)) * 10 });
+  });
+};
+S.logo = (t, lt) => {
+  const a = L(2);
+  H.wm.forEach((w, i) => revAt(w, t, a - .45 + i * .07, 1.1, 60));
+  set($("#wm"), { s: lerp(1.0, 1.06, P(t, a - .5, SC.logo.end)) });
+  revAt($("#lk"), t, a + 1.25, .9, 16);
+};
+S.brief = (t, lt) => {
+  const a = L(3);
+  revAt($("#bk"), t, SC.brief.start + .2);
+  wordsAt(H.bh, t, a, a + 1.2);
+  const ck = E.expo(P(t, SC.brief.start + .2, SC.brief.start + 1.2));
+  set($("#bcard"), { o: ck, y: (1 - ck) * 60, ry: lerp(-14, -6, ck) + Math.sin(lt * .4) * 1.5, rx: 3, b: (1 - ck) * 14 });
+  FIELDS.forEach(([, v], i) => {
+    const s0 = a + .5 + i * .62, n = Math.floor(clamp((t - s0) / .028, 0, v.length));
+    $("#bf" + i).textContent = v.slice(0, n);
+    $("#bc" + i).style.opacity = t > s0 - .1 && t < s0 + .62 && Math.floor(t * 3) % 2 === 0 ? 1 : 0;
+  });
+  STAT.forEach((_, i) => {
+    const at = a + 2.7 + i * 1.05;
+    revAt($("#st" + i), t, at, .6, 14);
+    const done = t > at + .9;
+    $("#tk" + i).classList.toggle("on", done); $("#tk" + i).textContent = done ? "✓" : "";
+    if (!done) { const sp = document.createElement("i"); sp.className = "spin"; sp.style.transform = `rotate(${t * 720}deg)`; $("#tk" + i).appendChild(sp); }
+  });
+  const ik = E.back(P(t, a + 5.9, a + 6.7));
+  set($("#bins"), { o: clamp(ik, 0, 1), y: (1 - ik) * 50, s: lerp(.92, 1, clamp(ik, 0, 1)), b: (1 - clamp(ik, 0, 1)) * 12, ry: -4 });
+};
+S.idea = (t, lt) => {
+  const a = L(4), pick = a + 2.9;
+  revAt($("#ik"), t, SC.idea.start + .2);
+  ROUTES.forEach((_, i) => {
+    const k = E.expo(P(t, a + .1 + i * .32, a + 1.1 + i * .32));
+    const pk = E.io(P(t, pick, pick + 1.0));
+    const el = $("#r" + i);
+    if (i < 2) set(el, { o: k * lerp(1, .28, pk), y: (1 - k) * 90 + pk * 30, s: lerp(1, .9, pk), b: (1 - k) * 14 + pk * 3, x: pk * (i === 0 ? -60 : -20) });
+    else {
+      set(el, { o: k, y: (1 - k) * 90 - pk * 10, s: lerp(1, 1.12, pk), b: (1 - k) * 14, x: -pk * 120 });
+      el.style.borderColor = `rgba(167,139,250,${.11 + pk * .5})`;
+      el.style.boxShadow = `inset 0 1px 0 rgba(255,255,255,.14), 0 50px 100px -30px rgba(0,0,0,.85), 0 0 ${pk * 120}px -20px rgba(139,92,246,${pk * .7})`;
+    }
+  });
+  const ck = E.back(P(t, pick + .6, pick + 1.3));
+  set($("#pick"), { o: clamp(ck, 0, 1), s: lerp(.8, 1, clamp(ck, 0, 1)), base: "translateX(-50%)", b: 0 });
+};
+S.make = (t, lt) => {
+  const a = L(5);
+  revAt($("#mk"), t, SC.make.start + .2);
+  wordsAt(H.mh, t, a, a + 1.2);
+  const pk = E.expo(P(t, SC.make.start + .1, SC.make.start + 1.3));
+  set($("#ph"), { o: pk, y: (1 - pk) * 120 + Math.sin(lt * .8) * 6, ry: lerp(-18, -6, pk) + Math.sin(lt * .35) * 3, rx: 2, b: (1 - pk) * 10 });
+  drawReel(Math.max(0, lt - .6));
+  FAN.forEach((_, i) => {
+    const at = a + 4.3 + i * .22, k = E.expo(P(t, at, at + 1.1));
+    const x = [400, 520, 630, 730][i], y = [-40, 70, 160, 250][i] - 20, r = [-8, -2, 4, 9][i];
+    set($("#fn" + i), { o: k, x: k * x, y: lerp(120, y, k) + Math.sin(lt * .9 + i) * 6, r: lerp(0, r, k), ry: -14, s: lerp(.7, .74, k), b: (1 - k) * 8 });
+  });
+  [["#m1", a + 1.6], ["#m2", a + 4.6], ["#m3", a + 6.6]].forEach(([id, at], i) => {
+    const k = E.back(P(t, at, at + .7)), kk = clamp(k, 0, 1);
+    set($(id), { o: kk, y: (1 - k) * 30 + Math.sin(lt * 1.1 + i * 2) * 5, s: lerp(.85, 1, kk), b: (1 - kk) * 10 });
+  });
+};
+S.hq = (t, lt) => {
+  const a = L(6);
+  revAt($("#hk"), t, SC.hq.start + .2);
+  wordsAt(H.hh, t, a, a + 1.1);
+  const up = E.io(P(t, a + 2.0, a + 2.9));
+  set($("#hh"), { y: -up * 40, s: lerp(1, .62, up), o: 1 - up * .0 });
+  set($("#hk"), { o: 1 - up });
+  const dk = E.expo(P(t, a + 2.2, a + 3.4));
+  set($("#dash"), { o: dk, y: lerp(160, 10, dk) - (t - a) * 4, rx: lerp(16, 6, dk), s: lerp(.92, .96, dk), b: (1 - dk) * 14 });
+  ["#hc1", "#hc2", "#hc3"].forEach((id, i) => revAt($(id), t, a + 3.4 + i * .75, .8, 40));
+};
+S.post = (t, lt) => {
+  const a = L(7), s0 = SC.post.start;
+  const ck = E.expo(P(t, s0 + .1, s0 + 1));
+  set($("#cmd"), { o: ck, y: (1 - ck) * 30, b: (1 - ck) * 10 });
+  $("#cmdT").textContent = "POST".slice(0, clamp(Math.floor((t - (s0 + .5)) / .09), 0, 4));
+  const press = P(t, a + .55, a + .8);
+  $("#cmdB").style.transform = `scale(${1 - Math.sin(press * Math.PI) * .08})`;
+  $("#cmdB").style.boxShadow = `0 0 ${60 * Math.sin(P(t, a + .55, a + 1.6) * Math.PI)}px rgba(139,92,246,.9)`;
+  const step0 = a + 1.0, gap = .95;
+  STEPS.forEach((_, i) => {
+    const at = step0 + i * gap;
+    revAt($("#ps" + i), t, at - .35, .5, 12);
+    const done = t > at + .55;
+    const tk = $("#pt" + i);
+    tk.classList.toggle("on", done); tk.textContent = done ? "✓" : "";
+    if (!done && t > at - .35) { const sp = document.createElement("i"); sp.className = "spin"; sp.style.transform = `rotate(${t * 720}deg)`; tk.appendChild(sp); }
+    $("#pn" + i).style.opacity = done ? 1 : .0;
+  });
+  revAt($("#opp"), t, step0 + 1 * gap + .4, .9, 40);
+  revAt($("#qa"), t, step0 + 5 * gap + .2, .8, 40);
+  $("#qaN").textContent = Math.round(90 * E.out(P(t, step0 + 5 * gap + .3, step0 + 5 * gap + 1.4)));
+  revAt($("#ready"), t, step0 + 6 * gap + .3, .8, 40);
+};
+S.learn = (t, lt) => {
+  const a = L(8);
+  revAt($("#lnk"), t, SC.learn.start + .2);
+  wordsAt(H.lnh, t, a, a + 1.1);
+  const ck = E.expo(P(t, SC.learn.start + .2, SC.learn.start + 1.2));
+  set($("#lcard"), { o: ck, y: (1 - ck) * 60, ry: lerp(-10, -5, ck), b: (1 - ck) * 12 });
+  BARS.forEach(([, v], i) => {
+    const k = E.out(P(t, a + .6 + i * .35, a + 2.2 + i * .35));
+    revAt($("#bb" + i), t, a + .4 + i * .35, .6, 14);
+    $("#bf_" + i).style.width = `${Math.abs(v) * 2.1 * k}%`;
+    $("#bv" + i).textContent = `${v > 0 ? "+" : "−"}${Math.round(Math.abs(v) * k)}%`;
+  });
+};
+S.edit = (t, lt) => {
+  const a = L(9), looks = a + 3.0, cut = a + 6.2;
+  revAt($("#ek"), t, SC.edit.start + .2);
+  wordsAt(H.eh, t, a, a + 1.0);
+  const out = E.io(P(t, a + 2.0, a + 2.6));
+  H.eh.forEach((w) => { if (out > 0) set(w, { o: 1 - out, y: -out * 20, b: out * 10 }); });
+  set($("#ek"), { o: 1 - out });
+  const bk = E.expo(P(t, a + 1.9, a + 3.0));
+  const lk = E.io(P(t, looks, looks + .6)), lkOut = E.io(P(t, cut - .5, cut));
+  const swap = E.io(P(t, cut, cut + .9));
+  set($("#br1"), { o: bk * (1 - swap), y: lerp(260, -120, bk) - (t - a) * 6, rx: lerp(22, 8, bk), s: lerp(.9, .96, bk) * lerp(1, .92, lk * (1 - lkOut)), b: (1 - bk) * 14 + lk * (1 - lkOut) * 8 });
+  set($("#br2"), { o: swap, y: lerp(-60, -200, swap) - (t - cut) * 10, rx: 6, s: lerp(1.04, 1.12, P(t, cut, SC.edit.end + .5)), b: (1 - swap) * 10 });
+  // cycling looks over the editor
+  const cyc = lk * (1 - lkOut);
+  set($("#looks"), { o: cyc, s: lerp(.9, 1, lk), y: (1 - lk) * 40, b: (1 - lk) * 10 });
+  const idx = clamp(Math.floor((t - looks) / .36), 0, LOOKS.length - 1);
+  LOOKS.forEach((_, i) => { $("#lk" + i).style.opacity = i === idx ? 1 : 0; });
+  $("#lookName").innerHTML = `<b>${idx + 1}</b>${LOOKS[idx][1]}`;
+  set($("#lookName"), { o: cyc, base: "translateX(-50%)" });
+};
+S.download = (t, lt) => {
+  const a = L(10);
+  revAt($("#dk"), t, SC.download.start + .2);
+  wordsAt(H.dh, t, a, a + 1.0);
+  TILES.forEach((_, i) => {
+    const at = a + .5 + i * .3, k = E.expo(P(t, at, at + 1));
+    set($("#dt" + i), { o: k, y: (1 - k) * 90 + Math.sin(lt * .9 + i) * 5, b: (1 - k) * 12, ry: (i - 1) * -6 });
+    const pg = E.io(P(t, a + 2.4 + i * .45, a + 3.6 + i * .45));
+    $("#dp" + i).style.width = pg * 100 + "%";
+    const tk = $("#dtk" + i); const done = pg >= 1; tk.classList.toggle("on", done); tk.textContent = done ? "✓" : "↓";
+    tk.style.transform = done ? "none" : `translateY(${Math.sin(t * 6 + i) * 4}px)`;
+  });
+};
+S.lang = (t, lt) => {
+  const a = L(11), s0 = SC.lang.start;
+  LANGS.forEach((_, i) => {
+    const at = s0 + .1 + i * .13, k = E.expo(P(t, at, at + .9)), z = .4 + (i % 4) * .2;
+    set($("#lg" + i), { o: k * lerp(.35, .9, z), y: (1 - k) * 40 - lt * 18 * z, x: Math.sin(lt * .5 + i) * 8 * z, b: (1 - k) * 14 + (1 - z) * 2.5 });
+  });
+  wordsAt(H.lh, t, a, a + 1.2);
+};
+S.end = (t, lt) => {
+  const a = L(12);
+  H.wm2.forEach((w, i) => revAt(w, t, a - .3 + i * .07, 1.1, 60));
+  set($("#wm2"), { s: lerp(1, 1.04, P(t, a, TL.total)) });
+  wordsAt(H.eh2, t, a + 1.0, a + 2.0);
+  const ck = E.back(P(t, a + 2.6, a + 3.3));
+  set($("#cta"), { o: clamp(ck, 0, 1), s: lerp(.85, 1, clamp(ck, 0, 1)), y: (1 - ck) * 20 });
+};
+
+/* ----------------------------------------------------------- light */
+function light(t) {
+  const glow = { open: .35, logo: 1, brief: .55, idea: .7, make: .8, hq: .6, post: .55, learn: .6, edit: .7, download: .6, lang: .8, end: 1 };
+  let g = 0; TL.scenes.forEach((s) => { const k = P(t, s.start - .4, s.start + 1.2) * (1 - P(t, s.end, s.end + 1)); g = Math.max(g, k * glow[s.name]); });
+  const a1 = $("#a1"), a2 = $("#a2"), a3 = $("#a3");
+  a1.style.cssText = `width:1100px;height:1100px;left:${560 + Math.sin(t * .13) * 260}px;top:${260 + Math.cos(t * .11) * 140}px;background:radial-gradient(circle,rgba(139,92,246,${.5 * g}),transparent 65%)`;
+  a2.style.cssText = `width:900px;height:900px;left:${1300 + Math.cos(t * .09) * 280}px;top:${520 + Math.sin(t * .12) * 160}px;background:radial-gradient(circle,rgba(34,211,238,${.32 * g}),transparent 65%)`;
+  a3.style.cssText = `width:800px;height:800px;left:${200 + Math.sin(t * .1 + 2) * 200}px;top:${700 + Math.cos(t * .08) * 120}px;background:radial-gradient(circle,rgba(99,102,241,${.3 * g}),transparent 65%)`;
+  $("#grain").style.transform = `translate(${(Math.sin(t * 91.7) * 50) | 0}px,${(Math.cos(t * 77.3) * 50) | 0}px)`;
+  $("#black").style.opacity = Math.max(1 - P(t, 0, .8), P(t, TL.total - .9, TL.total));
+}
+
+window.seek = function (t) {
+  light(t);
+  for (const name of Object.keys(S)) { const lt = vis(name, t); if (lt != null) S[name](t, lt); }
+  return true;
+};
+window.ready = async function () {
+  await document.fonts.ready;
+  await Promise.all([...document.images, ...REEL].map((im) => (im.complete ? 1 : new Promise((r) => { im.onload = im.onerror = r; }))));
+  return TL.total;
+};
+seek(0);
+</script>
+</body>
+</html>

@@ -1,0 +1,409 @@
+{
+  "doc": {
+    "v": 1,
+    "run_id": "automatic-sillage",
+    "brand": {
+      "name": "SILLAGE",
+      "handle": "@sillage",
+      "colors": [
+        "#405f48",
+        "#10261d",
+        "#faf1dc"
+      ],
+      "logo": null,
+      "logo_colors": [],
+      "product": null,
+      "cutout": null
+    },
+    "language": "English",
+    "look": {
+      "theme": "tweet",
+      "world": 0,
+      "fonts": "auto",
+      "palette": [
+        "#405f48",
+        "#10261d",
+        "#faf1dc"
+      ],
+      "aspect": "4:5"
+    },
+    "posts": [
+      {
+        "id": "p0-91892",
+        "kind": "point",
+        "type": "",
+        "kicker": "",
+        "title": "Simply SILLAGE.",
+        "body": "SILLAGE. Handmade.",
+        "img": "ai-aff3e0959a067a",
+        "theme": "bold",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true,
+        "single": true,
+        "cta": "Fig leaf   /   Eau de parfum",
+        "caption": "#ad SILLAGE. Handmade.",
+        "options": []
+      },
+      {
+        "id": "p1-91892",
+        "kind": "point",
+        "type": "",
+        "kicker": "",
+        "title": "Handmade",
+        "body": "Made for people who would love this product.",
+        "img": "ai-aff3e0959a067a",
+        "theme": "editorial",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true,
+        "single": true,
+        "cta": "Shop now",
+        "caption": "#ad SILLAGE. Handmade.",
+        "options": []
+      },
+      {
+        "id": "p2-91892",
+        "kind": "point",
+        "type": "",
+        "kicker": "",
+        "title": "Is there an easier way?",
+        "body": "Yes. SILLAGE.",
+        "img": "ai-aff3e0959a067a",
+        "theme": "tweet",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true,
+        "single": true,
+        "cta": "",
+        "caption": "#ad SILLAGE. Handmade.",
+        "options": []
+      },
+      {
+        "id": "p3-91892",
+        "kind": "point",
+        "type": "",
+        "kicker": "",
+        "title": "Meet SILLAGE.",
+        "body": "Handmade",
+        "img": "ai-aff3e0959a067a",
+        "theme": "noir",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true,
+        "single": true,
+        "cta": "Swipe up",
+        "caption": "#ad SILLAGE. Handmade.",
+        "options": []
+      }
+    ],
+    "carousel": [
+      {
+        "id": "s0-91892",
+        "kind": "cover",
+        "kicker": "The obvious choice",
+        "title": "Simply SILLAGE.",
+        "body": "",
+        "img": "ai-aff3e0959a067a",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true
+      },
+      {
+        "id": "s1-91892",
+        "kind": "point",
+        "kicker": "",
+        "title": "After the rain.",
+        "body": "",
+        "img": null,
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true
+      },
+      {
+        "id": "s2-91892",
+        "kind": "product",
+        "kicker": "SILLAGE",
+        "title": "Handmade",
+        "body": "Made for people who would love this product.",
+        "img": "ai-aff3e0959a067a",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true
+      },
+      {
+        "id": "s3-91892",
+        "kind": "cta",
+        "kicker": "SILLAGE",
+        "title": "After the rain",
+        "body": "Fig leaf   /   Eau de parfum",
+        "img": null,
+        "focus": {
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.0
+        },
+        "logo": true
+      }
+    ],
+    "caption": "#ad SILLAGE. Handmade.",
+    "hashtags": [
+      "#SILLAGE"
+    ],
+    "reel": {
+      "aspect": "9:16",
+      "voice": "none",
+      "mood": "dramatic",
+      "grade": "warm",
+      "pace": "story",
+      "captions": false,
+      "bars": false,
+      "storyline": "How SILLAGE turns daily frustration into quiet confidence for people who would love this product.",
+      "scenes": [
+        {
+          "id": "sc0",
+          "text": "Before the sun.",
+          "vo": "Before the sun.",
+          "role": "hook",
+          "emotion": "curious",
+          "action": "Person waking up in warm soft light before using Fig leaf perfume",
+          "broll": "Fig leaf perfume",
+          "camera": "wide",
+          "dur": null,
+          "visual": {
+            "type": "video",
+            "asset": "clip-12af1a28609135",
+            "offset": 10.25,
+            "available": 4.75
+          },
+          "anim": "slide",
+          "transition": "cut",
+          "stock_auto": true,
+          "focus": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "stock_query": "mist forest"
+        },
+        {
+          "id": "sc1",
+          "text": "",
+          "vo": "",
+          "role": "conflict",
+          "emotion": "tense",
+          "action": "Thoughtful close look at everyday friction without Fig leaf perfume",
+          "broll": "Fig leaf perfume",
+          "camera": "close_up",
+          "dur": null,
+          "visual": {
+            "type": "video",
+            "asset": "clip-b5a48932834a2e",
+            "offset": 6.25,
+            "available": 8.75
+          },
+          "anim": "slide",
+          "transition": "fade",
+          "stock_auto": true,
+          "focus": {
+            "x": 0.5,
+            "y": 0.4
+          },
+          "stock_query": "rain leaves"
+        },
+        {
+          "id": "sc2",
+          "text": "After the rain.",
+          "vo": "After the rain.",
+          "role": "twist_hero",
+          "emotion": "hopeful",
+          "action": "Clean natural focus on Fig leaf perfume in use",
+          "broll": "Fig leaf perfume",
+          "camera": "macro",
+          "dur": null,
+          "visual": {
+            "type": "video",
+            "asset": "clip-dfa5815e8af66c",
+            "offset": 6.0,
+            "available": 18.0
+          },
+          "anim": "slide",
+          "transition": "cut",
+          "stock_auto": true,
+          "focus": {
+            "x": 0.5,
+            "y": 0.7
+          },
+          "stock_query": "water drops"
+        },
+        {
+          "id": "sc3",
+          "text": "Green fig leaf.",
+          "vo": "Green fig leaf.",
+          "role": "payoff",
+          "emotion": "relieved",
+          "action": "Relaxed satisfaction in warm golden light with Fig leaf perfume",
+          "broll": "Fig leaf perfume",
+          "camera": "wide",
+          "dur": null,
+          "visual": {
+            "type": "video",
+            "asset": "clip-66a1676658a67a",
+            "offset": 7.0,
+            "available": 10.0
+          },
+          "anim": "slide",
+          "transition": "fade",
+          "stock_auto": true,
+          "focus": {
+            "x": 0.5,
+            "y": 0.4
+          },
+          "stock_query": "wet leaves"
+        },
+        {
+          "id": "sc4",
+          "text": "On your skin.",
+          "vo": "On your skin.",
+          "role": "tagline",
+          "emotion": "warm",
+          "action": "Calm closing hero focus on Fig leaf perfume",
+          "broll": "Fig leaf perfume",
+          "camera": "close_up",
+          "dur": null,
+          "visual": {
+            "type": "image",
+            "asset": "ai-aff3e0959a067a"
+          },
+          "wants": "photo",
+          "anim": "slide",
+          "transition": "fade"
+        }
+      ],
+      "end": {
+        "line": "After the rain",
+        "cta": "Fig leaf   /   Eau de parfum"
+      },
+      "style": "luxury",
+      "cameraMove": "push",
+      "typography": "serif",
+      "target": 15,
+      "letterbox": false,
+      "direction": "A quiet fig leaf perfume film. Begin in morning mist, follow a raindrop into a ripple, dissolve to wet foliage and reveal the bottle. Deep greens and cream, soft serif type and a restrained score.",
+      "focus": "auto"
+    },
+    "library": [
+      {
+        "id": "ai-aff3e0959a067a",
+        "kind": "ai",
+        "url": "/library/ai-aff3e0959a067a.jpg",
+        "w": 1024,
+        "h": 1280,
+        "credit": "AI photo"
+      },
+      {
+        "id": "clip-b5a48932834a2e",
+        "kind": "video",
+        "url": "/library/clip-b5a48932834a2e.mp4",
+        "video": true,
+        "credit": "Rain wetting the leaves of a tree in the / Mixkit",
+        "source_url": "https://mixkit.co/free-stock-video/rain-wetting-the-leaves-of-a-tree-in-the-garden-18309/",
+        "title": "Rain wetting the leaves of a tree in the garden"
+      },
+      {
+        "id": "clip-12af1a28609135",
+        "kind": "video",
+        "url": "/library/clip-12af1a28609135.mp4",
+        "video": true,
+        "credit": "Forest with mist above / Mixkit",
+        "source_url": "https://mixkit.co/free-stock-video/forest-with-mist-above-2219/",
+        "title": "Forest with mist above"
+      },
+      {
+        "id": "clip-dfa5815e8af66c",
+        "kind": "video",
+        "url": "/library/clip-dfa5815e8af66c.mp4",
+        "video": true,
+        "credit": "Single drops of water create ripples / Mixkit",
+        "source_url": "https://mixkit.co/free-stock-video/single-drops-of-water-create-ripples-110/",
+        "title": "Single drops of water create ripples"
+      },
+      {
+        "id": "clip-66a1676658a67a",
+        "kind": "video",
+        "url": "/library/clip-66a1676658a67a.mp4",
+        "video": true,
+        "credit": "Wet flowers with green leaves / Mixkit",
+        "source_url": "https://mixkit.co/free-stock-video/wet-flowers-with-green-leaves-1894/",
+        "title": "Wet flowers with green leaves"
+      }
+    ],
+    "queries": [
+      "Fig leaf perfume",
+      "Fig leaf perfume",
+      "Fig leaf perfume",
+      "Fig leaf perfume",
+      "Fig leaf perfume"
+    ],
+    "needs_copy": true,
+    "scene_prompts": [],
+    "updated": 1797609491.8927097
+  },
+  "audio": {
+    "voice": null,
+    "natural": [
+      2.12,
+      1.8,
+      2.12,
+      2.12,
+      2.12
+    ],
+    "durs": [
+      2.5,
+      1.875,
+      3.125,
+      2.5,
+      1.8
+    ],
+    "starts": [
+      0,
+      2.5,
+      4.375,
+      7.5,
+      10.0
+    ],
+    "total": 15.0,
+    "bpm": 96,
+    "music": "/media/automatic-sillage/edit/music-03254f557c2c.wav",
+    "voices": {
+      "ava": "Ava \u00b7 warm, natural & expressive",
+      "andrew": "Andrew \u00b7 calm, thoughtful storyteller",
+      "jenny": "Jenny \u00b7 gentle, friendly & clear",
+      "neerja": "Neerja \u00b7 Indian English, expressive",
+      "prabhat": "Prabhat \u00b7 Indian English, grounded",
+      "swara": "Swara \u00b7 Hindi, warm & expressive",
+      "madhur": "Madhur \u00b7 Hindi, deep & calm",
+      "ryan": "Ryan \u00b7 British, understated"
+    }
+  }
+}

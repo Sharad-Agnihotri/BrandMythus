@@ -1,0 +1,214 @@
+{
+  "doc": {
+    "brand": {
+      "name": "SILLAGE",
+      "handle": ""
+    },
+    "look": {
+      "theme": "bold",
+      "fonts": "loud",
+      "palette": [
+        "#405f48",
+        "#10261d",
+        "#faf1dc"
+      ]
+    },
+    "library": [
+      {
+        "id": "v15",
+        "url": "/media/stock-proof-sillage/shot0.mp4",
+        "video": true,
+        "credit": "A tranquil forest amids the morning mist / Mixkit"
+      },
+      {
+        "id": "v17",
+        "url": "/media/stock-proof-sillage/shot1.mp4",
+        "video": true,
+        "credit": "Rain water drops falling from a tree lea / Mixkit"
+      },
+      {
+        "id": "v0",
+        "url": "/media/stock-proof-sillage/shot2.mp4",
+        "video": true,
+        "credit": "Single drops of water create ripples / Mixkit"
+      },
+      {
+        "id": "v2",
+        "url": "/media/stock-proof-sillage/shot3.mp4",
+        "video": true,
+        "credit": "Close up view of green leaves of a wet p / Mixkit"
+      },
+      {
+        "id": "bottle",
+        "url": "/media/proof-7518e49b7122/kit/scene-0.jpg"
+      }
+    ],
+    "reel": {
+      "scenes": [
+        {
+          "visual": {
+            "asset": "v15",
+            "type": "video"
+          },
+          "role": "hook",
+          "text": "Before the sun.",
+          "vo": "",
+          "action": "mist",
+          "camera": "wide",
+          "dur": 2.61,
+          "focus": {
+            "x": 0.5,
+            "y": 0.4
+          },
+          "transition": "cut",
+          "anim": "slide"
+        },
+        {
+          "visual": {
+            "asset": "v17",
+            "type": "video"
+          },
+          "role": "conflict",
+          "text": "",
+          "vo": "",
+          "action": "leaf",
+          "camera": "wide",
+          "dur": 1.96,
+          "focus": {
+            "x": 0.5,
+            "y": 0.4
+          },
+          "transition": "fade",
+          "anim": "slide"
+        },
+        {
+          "visual": {
+            "asset": "v0",
+            "type": "video"
+          },
+          "role": "escalation",
+          "text": "After the rain.",
+          "vo": "",
+          "action": "rainfall",
+          "camera": "wide",
+          "dur": 2.6,
+          "focus": {
+            "x": 0.5,
+            "y": 0.4
+          },
+          "transition": "cut",
+          "anim": "slide"
+        },
+        {
+          "visual": {
+            "asset": "v2",
+            "type": "video"
+          },
+          "role": "payoff",
+          "text": "Green fig leaf.",
+          "vo": "",
+          "action": "leaf",
+          "camera": "wide",
+          "dur": 1.96,
+          "focus": {
+            "x": 0.5,
+            "y": 0.4
+          },
+          "transition": "fade",
+          "anim": "slide"
+        },
+        {
+          "visual": {
+            "asset": "bottle",
+            "type": "image"
+          },
+          "role": "twist_hero",
+          "text": "On your skin.",
+          "vo": "",
+          "action": "bottle",
+          "camera": "wide",
+          "dur": 3.27,
+          "focus": {
+            "x": 0.5,
+            "y": 0.4
+          },
+          "transition": "fade",
+          "anim": "slide"
+        }
+      ],
+      "aspect": "9:16",
+      "end": {
+        "line": "After the rain",
+        "cta": "Fig leaf   /   Eau de parfum"
+      },
+      "bars": false,
+      "style": "luxury",
+      "grade": "filmic",
+      "pace": "story",
+      "mood": "warm",
+      "cameraMove": "push",
+      "typography": "serif",
+      "target": 0,
+      "voice": "none",
+      "captions": false,
+      "letterbox": false,
+      "direction": "A quiet fig leaf perfume film. Begin in morning mist, follow a raindrop into a ripple, dissolve to wet foliage and reveal the bottle. Deep greens and cream, soft serif type and a restrained score.",
+      "focus": "auto"
+    }
+  },
+  "audio": {
+    "voice": null,
+    "natural": [
+      1.8,
+      1.8,
+      1.8,
+      1.8,
+      1.8
+    ],
+    "durs": [
+      2.61,
+      1.96,
+      2.6,
+      1.96,
+      3.27
+    ],
+    "starts": [
+      0,
+      2.61,
+      4.57,
+      7.17,
+      9.13
+    ],
+    "total": 15.0,
+    "bpm": 92,
+    "music": "/media/stock-proof-sillage/edit/music-1f585f45152e.wav",
+    "voices": {
+      "ava": "Ava \u00b7 warm, natural & expressive",
+      "andrew": "Andrew \u00b7 calm, thoughtful storyteller",
+      "jenny": "Jenny \u00b7 gentle, friendly & clear",
+      "neerja": "Neerja \u00b7 Indian English, expressive",
+      "prabhat": "Prabhat \u00b7 Indian English, grounded",
+      "swara": "Swara \u00b7 Hindi, warm & expressive",
+      "madhur": "Madhur \u00b7 Hindi, deep & calm",
+      "ryan": "Ryan \u00b7 British, understated"
+    }
+  },
+  "sources": [
+    [
+      "A tranquil forest amids the morning mist",
+      "https://mixkit.co/free-stock-video/a-tranquil-forest-amids-the-morning-mist-50867/"
+    ],
+    [
+      "Rain water drops falling from a tree leaf",
+      "https://mixkit.co/free-stock-video/rain-water-drops-falling-from-a-tree-leaf-51033/"
+    ],
+    [
+      "Single drops of water create ripples",
+      "https://mixkit.co/free-stock-video/single-drops-of-water-create-ripples-110/"
+    ],
+    [
+      "Close up view of green leaves of a wet plant",
+      "https://mixkit.co/free-stock-video/close-up-view-of-green-leaves-of-a-wet-plant-51032/"
+    ]
+  ]
+}

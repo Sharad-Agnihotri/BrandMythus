@@ -1,0 +1,36 @@
+/* Phones and touch screens, shared by every page.
+   Smooth first: the effects that make phones stutter (animated grain, heavy glass blur, the custom cursor)
+   are lightened or switched off; then comfort: no zoom-on-focus, no grey tap flash, safe areas, thumb-sized targets. */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+* { -webkit-tap-highlight-color: transparent; }
+a, button, input, select, textarea, label, summary { touch-action: manipulation; }
+img, video, canvas { max-width: 100%; }
+
+@media (hover: none), (max-width: 860px) {
+  .cursor { display: none !important; }
+  body.has-cursor, body.has-cursor * { cursor: auto !important; }
+  /* a full-screen animated noise layer repaints every frame: keep the texture, drop the motion */
+  .grain { animation: none !important; inset: 0 !important; opacity: 0.04 !important; }
+  /* glass blur is the most expensive thing a phone GPU does while scrolling */
+  :root { --glass-blur: blur(12px) saturate(140%); --glass-blur-lg: blur(18px) saturate(140%); }
+}
+
+@media (max-width: 860px) {
+  html, body { overflow-x: clip; }
+  body { overscroll-behavior-y: none; }
+  /* iOS zooms into any text field under 16px */
+  input:not([type=range]):not([type=checkbox]):not([type=color]), select, textarea { font-size: 16px !important; }
+  /* snap-scrolling traps the thumb on sections taller than the screen */
+  html { scroll-snap-type: none !important; }
+  .slide { scroll-snap-align: none !important; }
+  /* thumb-sized targets */
+  .btn, .go-btn, .cmd-go, .b, .step-nav .next, .step-nav .back { min-height: 44px; }
+  /* posts drawn on canvas scale to their column */
+  .board2 canvas.pc, .pcard canvas { width: 100%; height: auto; display: block; border-radius: 12px; }
+}
+
+@supports (padding: max(0px)) {
+  @media (max-width: 860px) {
+    body { padding-bottom: env(safe-area-inset-bottom); }
+  }
+}

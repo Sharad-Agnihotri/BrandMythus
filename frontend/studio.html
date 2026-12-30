@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Start a project · BrandMythus</title>
+<meta name="theme-color" content="#0d0c0a">
+<link rel="icon" href="assets/brand/favicon.svg?v=5" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/brand/app-icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Bengali:wght@500&family=Noto+Sans+Devanagari:wght@500&family=Noto+Sans+Tamil:wght@500&family=Noto+Sans+Telugu:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="vendor/lenis.css">
+<link rel="stylesheet" href="css/type.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/live.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/project.css">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=Space+Grotesk:wght@500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/trends.css">
+<link rel="stylesheet" href="css/mobile.css">
+<link rel="stylesheet" href="css/nav.css">
+<link rel="stylesheet" href="css/unify.css">
+<link rel="stylesheet" href="css/reel-direction.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="wipe" id="wipe" aria-hidden="true"></div>
+
+<header class="nav solid" style="z-index:50">
+  <a class="logo" href="index.html" data-wipe><svg class="bm" viewBox="-12 -88 678.3 108" role="img" aria-label="brandmythus"><use class="bm-m" href="assets/brand/sprite.svg?v=5#mark"/><use class="bm-w" href="assets/brand/sprite.svg?v=5#word"/></svg></a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="hq.html">Brand HQ</a>
+    <a href="studio.html">Create</a>
+    <a href="calendar.html">Calendar</a>
+    <a href="trends.html">Trends</a>
+    <a href="team.html">Team</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="brief-sec wrap" id="briefSec">
+    <div class="brief-grid">
+      <div class="brief-intro">
+        <span class="eyebrow" id="engine"><i></i>Checking our team…</span>
+        <h1>Let's make your <em>campaign.</em></h1>
+        <p>Tell us about your brand, the look you like and the posts you want. We only use the facts you give us — and come back with work that looks like <em>you</em>.</p>
+        <ul class="get-list">
+          <li><i>💡</i>One big idea and a tagline</li>
+          <li><i>🎬</i>A short video ad for Reels &amp; Shorts</li>
+          <li><i>🖼️</i>One post and a 4-slide carousel, designed in your brand's look</li>
+          <li><i>✍️</i>Captions for every post</li>
+          <li><i>📦</i>All of it in one download</li>
+          <li><i>💬</i>Change any words, then test it with 100 people</li>
+        </ul>
+      </div>
+      <form class="form-card" id="brief" autocomplete="off" novalidate>
+        <div class="keptbar" id="keptBar" hidden><span></span><button type="button" id="freshBtn">Start fresh</button></div>
+        <div class="steps-h" id="stepsH">
+          <button type="button" data-go="0" class="on"><i>1</i>Brand</button>
+          <button type="button" data-go="1"><i>2</i>Look</button>
+          <button type="button" data-go="2"><i>3</i>Content</button>
+          <button type="button" data-go="3" disabled><i>4</i>Check</button>
+          <button type="button" data-go="4" disabled><i>5</i>Found</button>
+        </div>
+
+        <!-- 1 · the brand, in facts -->
+        <fieldset class="step on" data-step="0">
+          <div class="kitbar" id="kitBar" hidden><label for="kitPick">Your brands</label>
+            <select id="kitPick"><option value="">A new brand</option></select><span>fills in everything we know</span></div>
+          <div class="two">
+            <div class="q"><label for="brand">Brand name</label><input id="brand" required maxlength="60" placeholder="e.g. Kettlr"></div>
+            <div class="q"><label for="product">What do you sell?</label><input id="product" required maxlength="200" placeholder="e.g. a smart electric kettle"></div>
+          </div>
+          <div class="q"><label for="truth">What makes it better than the rest?</label><input id="truth" required maxlength="160" placeholder="e.g. boils water in 60 seconds, auto-off"></div>
+          <div class="two">
+            <div class="q"><label for="audience">Who buys it?</label><input id="audience" maxlength="120" placeholder="e.g. hostel students, first jobbers"></div>
+            <div class="q"><label for="price">Price <span>(optional)</span></label><input id="price" maxlength="120" placeholder="e.g. ₹1,299"></div>
+          </div>
+          <div class="q"><label for="proof">Real proof <span>(reviews, ratings, numbers, awards — we only use what you write here)</span></label>
+            <textarea id="proof" maxlength="400" rows="2" placeholder="e.g. 4.5★ on Amazon from 1,200 reviews · sold 50,000 units · featured in YourStory"></textarea></div>
+          <div class="two">
+            <div class="q"><label for="offer">Current offer <span>(optional)</span></label><input id="offer" maxlength="200" placeholder="e.g. 20% off this week, code KETTLE20"></div>
+            <div class="q"><label for="website">Website <span>(optional — we read it)</span></label><input id="website" maxlength="300" placeholder="e.g. kettlr.in"></div>
+          </div>
+          <div class="step-nav"><span></span><button type="button" class="next" data-next>Next: your look →</button></div>
+        </fieldset>
+
+        <!-- 2 · the look, chosen by eye -->
+        <fieldset class="step" data-step="1">
+          <p class="look-lede">Both are optional. Add them if you have them.</p>
+          <div class="two">
+            <label class="drop" id="dropLogo"><input type="file" accept="image/*" data-kind="logo" hidden><span class="dz-in"><b>Your logo</b><small>PNG works best</small></span></label>
+            <label class="drop" id="dropProduct"><input type="file" accept="image/*" data-kind="product" multiple hidden><span class="dz-in"><b>Product photos</b><small>Up to 4 · plain background = clean cut-out</small></span></label>
+          </div>
+          <p class="hint-real">Posts look real only with <b>your real product photos</b>. Without them we use AI photos, which can't show your exact product.</p>
+          <details class="more-opts"><summary>More options</summary>
+          <div class="q"><label>Who designs it?</label>
+            <div class="types who2" id="designer">
+              <button type="button" data-v="director" class="on"><b>Our art director</b><small>Designs a look for your brand from the words you write about it</small></button>
+              <button type="button" data-v="classic"><b>A classic style</b><small>Pick from 8 ready styles</small></button>
+            </div></div>
+          <div class="q" id="classicBox" hidden><label>Pick up to 3 styles <span>(live preview with your brand)</span></label>
+            <div class="styles" id="styles"></div></div>
+          <div class="two">
+            <div class="q"><label>Brand colour</label>
+              <div class="colour"><input type="color" id="color" value="#E0A458"><label class="tick"><input type="checkbox" id="colorAuto" checked> Let us choose</label></div></div>
+            <div class="q"><label>Photos in your posts</label>
+              <div class="pills single" id="photoMode"><button type="button" data-v="product" class="on">📦 My product</button><button type="button" data-v="lifestyle">📸 People &amp; moments</button><button type="button" data-v="type">🔤 Just words</button></div></div>
+          </div>
+          </details>
+          <div class="step-nav"><button type="button" class="back" data-back>← Back</button><button type="button" class="next" data-next>Next: your content →</button></div>
+        </fieldset>
+
+        <!-- 3 · what to post and how it sounds -->
+        <fieldset class="step" data-step="2">
+          <div class="q"><label>Vibe <span>(one or more)</span></label>
+            <div class="pills multi" id="tone">
+              <button type="button" data-v="absurd">😂 Funny</button><button type="button" data-v="relatable" class="on">🙋 Relatable</button><button type="button" data-v="nostalgic">📼 Nostalgic</button><button type="button" data-v="roast">🔥 Savage</button><button type="button" data-v="dramatic">🎭 Dramatic</button><button type="button" data-v="wholesome">🤗 Warm</button>
+            </div></div>
+          <reel-direction id="reelPlan"></reel-direction>
+          <div class="q"><label for="look">How should your posts look? <span>(optional, in your own words)</span></label>
+            <textarea id="look" maxlength="300" rows="3" placeholder="e.g. Overhead shot of the cup on a cream linen table, morning shadows, forest green serif headline at the top. No stickers."></textarea></div>
+          <details class="more-opts"><summary>More options</summary>
+          <div class="q"><label>What kind of posts do you want? <span>(pick up to 4)</span></label>
+            <div class="types" id="types">
+              <button type="button" data-v="product" class="on"><b>Product showcase</b><small>Your product as the hero</small></button>
+              <button type="button" data-v="meme" class="on"><b>Memes &amp; relatable</b><small>Situations people send to friends</small></button>
+              <button type="button" data-v="tips" class="on"><b>Tips &amp; how-to</b><small>Useful, saveable</small></button>
+              <button type="button" data-v="story"><b>Customer stories</b><small>Real reviews, real use</small></button>
+              <button type="button" data-v="offer"><b>Offer / launch</b><small>Needs a current offer</small></button>
+              <button type="button" data-v="bts"><b>Behind the scenes</b><small>How it's made, the team</small></button>
+              <button type="button" data-v="festive"><b>Festive &amp; moments</b><small>Festivals, seasons, trends</small></button>
+            </div></div>
+          <div class="two sliders">
+            <label class="q"><span class="sl-l"><span>Serious</span><span>Funny</span></span><input type="range" id="humour" min="0" max="100" value="55"></label>
+            <label class="q"><span class="sl-l"><span>Everyday</span><span>Premium</span></span><input type="range" id="premium" min="0" max="100" value="50"></label>
+          </div>
+          <div class="two">
+            <div class="q"><label for="language">Language</label>
+              <select id="language"><option>English</option><option>Hindi</option><option>Tamil</option><option>Telugu</option><option>Bengali</option><option>Marathi</option><option>Kannada</option><option>Malayalam</option><option>Gujarati</option></select></div>
+            <div class="q"><label for="inspiration">Brands you admire <span>(optional)</span></label><input id="inspiration" maxlength="200" placeholder="e.g. Zomato, boAt, Sleepy Owl"></div>
+          </div>
+          <div class="two">
+            <div class="q"><label for="always">Words you always use <span>(optional)</span></label><input id="always" maxlength="200" placeholder="e.g. small batch, made in Pune"></div>
+            <div class="q"><label for="never">Never say or show <span>(optional)</span></label><input id="never" maxlength="200" placeholder="e.g. no competitor names, no slang"></div>
+          </div>
+          </details>
+          <div class="step-nav"><button type="button" class="back" data-back>← Back</button>
+            <button class="go-btn" id="goBtn" type="submit" data-cursor="Go">Check what we understood
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+          <p class="small-note">Nothing is posted anywhere. You see it all first. · <button type="button" class="linkbtn" id="saveKit">Save this brand for later</button></p>
+        </fieldset>
+
+        <!-- 4 · the playback: what we understood, before anything is made -->
+        <fieldset class="step" data-step="3">
+          <div class="pb-head"><h3>Here's what we <em>understood.</em></h3><p>Fix anything that's off — everything we make follows this.</p></div>
+          <div class="pb-ask" id="pbAsk" hidden></div>
+          <div class="pb-ask" id="pbFallback" hidden><b>Our planner is away right now.</b><span style="font-size:14px;color:var(--bone-2)">We've filled this in from your answers. Check it, fix anything, then make your campaign.</span></div>
+          <div class="q"><label for="uProduct">What you sell</label><input id="uProduct" maxlength="200"></div>
+          <div class="two">
+            <div class="q"><label for="uBuyer">Who buys it</label><textarea id="uBuyer" rows="2" maxlength="300"></textarea></div>
+            <div class="q"><label for="uWhy">Why they buy it</label><textarea id="uWhy" rows="2" maxlength="300"></textarea></div>
+          </div>
+          <div class="q"><label for="uFacts">Facts we'll use <span>(one per line — we use only these, nothing invented)</span></label><textarea id="uFacts" rows="4"></textarea></div>
+          <div class="two">
+            <div class="q"><label for="uOffer">Offer</label><input id="uOffer" maxlength="200" placeholder="No offer"></div>
+            <div class="q"><label for="uTone">How it should sound</label><input id="uTone" maxlength="200"></div>
+          </div>
+          <div class="q"><label>The posts we'll make</label><div class="pb-plan" id="uPlan"></div></div>
+          <div class="q"><label for="uAvoid">We'll avoid <span>(one per line)</span></label><textarea id="uAvoid" rows="2"></textarea></div>
+          <div class="step-nav"><button type="button" class="back" data-back>← Change my answers</button>
+            <button class="go-btn" id="makeBtn" type="button" data-cursor="Go">See what we found for you
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+          <p class="small-note">Nothing is posted anywhere.</p>
+        </fieldset>
+
+        <!-- 5 · what we found: the brand's world, before we write a word -->
+        <fieldset class="step" data-step="4">
+          <div class="pb-head"><h3>Here's what we <em>found</em> for you.</h3><p>Your website, the news, live trends, your competitors and what's coming up - all of it shapes your posts.</p></div>
+          <div id="foundBox"><p class="tload">Reading the web for your brand… (about 20 seconds)</p></div>
+          <div class="step-nav stick"><button type="button" class="back" data-back>← Back to the check</button>
+            <button class="go-btn" id="goMake" type="button" data-cursor="Go">Make my campaign
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+          <p class="small-note">Nothing is posted anywhere. You see it all first.</p>
+        </fieldset>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- making it -->
+<div class="making" id="making">
+  <canvas id="gl"></canvas>
+  <div class="making-in">
+    <div class="for" id="mkFor"></div>
+    <h2 id="mkTitle">Reading your <em>brief</em></h2>
+    <p class="sub" id="mkSub">Our creative director is on it.</p>
+    <div class="routes-live" id="mkRoutes"></div>
+    <div class="bar"><i id="mkBar"></i></div>
+    <div class="teaser" id="mkTeaser"><span>We've cracked it</span><b id="mkLine"></b></div>
+    <p class="mk-note">You can leave this page. We keep working, and the campaign lands in Brand HQ.</p>
+    <button type="button" class="mk-stop" id="mkStop">Stop making this</button>
+  </div>
+</div>
+
+<!-- the reveal -->
+<div class="reveal" id="reveal" data-lenis-prevent>
+  <section class="chap" data-c="idea"><div class="chap-in">
+    <div class="k">01 · Your big idea</div>
+    <div class="idea-name" id="rIdea"></div>
+    <div class="tagline" id="rLine"></div>
+    <p class="idea-sum" id="rSum"></p>
+    <p class="idea-why" id="rWhy"></p>
+    <button class="alts-btn" id="altsBtn">See two other directions</button>
+    <div class="alts" id="alts"></div>
+  </div></section>
+
+  <section class="chap" data-c="ad"><div class="chap-in ad-grid">
+    <div id="rPhone"></div>
+    <div>
+      <div class="k">02 · Your ad</div>
+      <h2>Made for <em>Reels &amp; Shorts.</em></h2>
+      <p class="lead" id="rAdLead">Being cut right now…</p>
+      <div class="ad-facts" id="rFacts"></div>
+      <div class="deliver" style="margin-top:28px"><a class="btn" id="dlFilm" aria-disabled="true" download data-cursor="Save">Download the ad</a></div>
+    </div>
+  </div></section>
+
+  <section class="chap" data-c="posts"><div class="chap-in">
+    <div class="k">03 · Your posts</div>
+    <h2>Your posts. <em>Ready to upload.</em></h2>
+    <p class="lead">Each one says the same idea a different way.</p>
+    <div class="dirbar" id="dirBar" hidden></div>
+    <div class="posts-row" id="rPosts"></div>
+  </div></section>
+
+  <section class="chap" data-c="brand"><div class="chap-in">
+    <div class="k">04 · Why it will work</div>
+    <h2>Built on <em>a real truth.</em></h2>
+    <div class="brand-sys">
+      <div><div class="insight" id="rInsight"></div><p class="voice" id="rVoice"></p><div class="learned" id="rLearned" hidden></div></div>
+      <div><div class="k" style="color:var(--dim)">Campaign colours</div><div class="sw" id="rSw"></div></div>
+    </div>
+  </div></section>
+
+  <section class="chap final-chap" data-c="take"><div class="chap-in">
+    <div class="k">05 · It's yours</div>
+    <h2>Your campaign is <em>ready to launch.</em></h2>
+    <div class="checks"><span>✓ Big idea + tagline</span><span>✓ Video ad</span><span>✓ Posts</span><span>✓ Captions</span><span>✓ Campaign notes</span></div>
+    <p class="dim" style="max-width:560px">Make it yours in the Edit Room: pick the look, turn it into a carousel, change any word or picture, cut the reel with your voice and music - then download.</p>
+    <div class="final-acts">
+      <a class="btn primary" id="openEdit" aria-disabled="true" data-cursor="Edit">Open the Edit Room</a>
+      <a class="btn" id="dlKit" aria-disabled="true" download data-cursor="Save">Download everything (.zip)</a>
+      <a class="btn" id="openPitch" aria-disabled="true" data-wipe data-cursor="Open">Open the client presentation</a>
+      <a class="btn" id="openHq" href="hq.html" data-wipe data-cursor="Open">See it in Brand HQ</a>
+      <button class="btn" id="againBtn">Start a new campaign</button>
+    </div>
+  </div></section>
+</div>
+<button class="cd-open" id="cdOpen" data-cursor="Chat">💬 Talk to your creative director</button>
+<div class="cd-scrim" id="cdScrim"></div>
+<aside class="cd" id="cd" data-lenis-prevent aria-label="Creative director chat">
+  <div class="cd-head"><div><b>Your creative director</b><small id="cdEngine">Ask for any change</small></div><button id="cdClose" aria-label="Close chat" title="Close (Esc)">✕</button></div>
+  <div class="cd-msgs" id="cdMsgs"><div class="msg them">Like it? Want it funnier, shorter, more premium, or a festive version? Tell me what to change and I'll remake it.</div></div>
+  <div class="cd-chips" id="cdChips"><button>Make it funnier</button><button>Shorter, punchier tagline</button><button>More premium</button><button>Make a festive version</button><button>Less Hindi, more English</button></div>
+  <form class="cd-form" id="cdForm"><input id="cdInput" aria-label="Ask for a change" maxlength="500" placeholder="e.g. make the ad about Monday mornings" autocomplete="off"><button type="submit">Send</button></form>
+</aside>
+<nav class="chap-nav" id="chapNav" aria-label="Campaign chapters">
+  <div class="chap-dots" id="chapDots"></div>
+  <div class="nav-btns"><button class="btn-prev" id="prevBtn">Back</button><button class="btn-next" id="nextBtn">Next <span>→</span></button></div>
+</nav>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/SplitText.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/core.js"></script>
+<script src="js/phone.js"></script>
+<script src="js/gl.js"></script>
+<script src="vendor/jszip.min.js"></script>
+<script src="js/render.js"></script>
+<script src="js/worlds.js"></script>
+<script src="js/trendcards.js"></script>
+<script src="js/reel-direction.js"></script>
+<script src="js/project.js"></script>
+</body>
+</html>

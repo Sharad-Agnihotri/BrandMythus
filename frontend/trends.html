@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trends · BrandMythus</title>
+<meta name="description" content="What people are sharing right now, checked and explained, and which trends your brand can ride.">
+<meta name="theme-color" content="#0d0c0a">
+<link rel="icon" href="assets/brand/favicon.svg?v=5" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/brand/app-icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="vendor/lenis.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/trends.css">
+<link rel="stylesheet" href="css/mobile.css">
+<link rel="stylesheet" href="css/nav.css">
+<link rel="stylesheet" href="css/unify.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="wipe" id="wipe" aria-hidden="true"></div>
+<header class="nav solid" id="nav">
+  <a class="logo" href="index.html" data-wipe><svg class="bm" viewBox="-12 -88 678.3 108" role="img" aria-label="brandmythus"><use class="bm-m" href="assets/brand/sprite.svg?v=5#mark"/><use class="bm-w" href="assets/brand/sprite.svg?v=5#word"/></svg></a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="hq.html">Brand HQ</a>
+    <a href="studio.html">Create</a>
+    <a href="calendar.html">Calendar</a>
+    <a href="trends.html">Trends</a>
+    <a href="team.html">Team</a>
+  </nav>
+</header>
+
+<main id="main" class="tr-main">
+  <section class="tr-head">
+    <span class="eyebrow"><i></i><span id="updated">Checking…</span></span>
+    <h1>What people are <em>sharing right now.</em></h1>
+    <p>Fresh, filtered and explained, with where else each one shows up. We leave out politics, religion, crime and tragedy.</p>
+  </section>
+
+  <div class="tr-grid">
+    <section class="tr-card tr-social" id="board">
+      <div class="tabs" id="soTabs" role="tablist" aria-label="Where it's trending"></div>
+      <p class="tnote" id="boardNote" hidden></p>
+      <ul class="so-list" id="social"><li><p class="tload">Checking what's trending…</p></li></ul>
+    </section>
+
+    <section class="tr-card tr-ride">
+      <h2>Ride one with <em>your brand</em></h2>
+      <p class="sub">We read the stories behind today's trends and show the few that truly fit you, if any.</p>
+      <form class="ride-form" id="rideForm" autocomplete="off">
+        <label for="rBrand">Brand name</label><input id="rBrand" required maxlength="60" placeholder="e.g. Tapri Co.">
+        <label for="rProduct">What you sell</label><input id="rProduct" required maxlength="200" placeholder="e.g. masala chai premix sachets">
+        <label for="rAudience">Who buys it <span>(optional)</span></label><input id="rAudience" maxlength="160" placeholder="e.g. office goers and students">
+        <button type="submit" id="rGo">Find trends for my brand</button>
+      </form>
+      <div class="ride-out" id="rideOut" aria-live="polite"></div>
+    </section>
+  </div>
+</main>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/SplitText.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/core.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/trendcards.js"></script>
+<script src="js/trends.js"></script>
+</body>
+</html>
